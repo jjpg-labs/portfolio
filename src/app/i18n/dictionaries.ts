@@ -54,7 +54,7 @@ export const dictionaries = {
       mode: 'Modalidad',
       modeValue: 'Remoto · híbrido',
       languages: 'Idiomas',
-      languagesValue: 'ES nativo · EN B1',
+      languagesValue: 'ES nativo · EN B2 (habla B1)',
     },
     hero: {
       availability: 'En remoto desde España',
@@ -385,7 +385,7 @@ export const dictionaries = {
         },
         {
           q: '¿En qué idiomas trabajas?',
-          a: 'Español nativo e inglés B1.',
+          a: 'Español nativo. Inglés B2 (EF SET 52/100, nov-2026): comprensión B2; conversación B1, en mejora con clases semanales con tutor.',
         },
         {
           q: '¿Qué necesitas saber para responderme bien?',
@@ -477,7 +477,7 @@ export const dictionaries = {
       mode: 'Mode',
       modeValue: 'Remote · hybrid',
       languages: 'Languages',
-      languagesValue: 'ES native · EN B1',
+      languagesValue: 'ES native · EN B2 (B1 speaking)',
     },
     hero: {
       availability: 'Remote from Spain',
@@ -802,7 +802,7 @@ export const dictionaries = {
         },
         {
           q: 'Which languages do you work in?',
-          a: 'Spanish (native) and English (B1).',
+          a: 'Spanish (native). English B2 (EF SET 52/100, Nov 2026): B2 comprehension; B1 conversation, improving with weekly 1:1 tutoring.',
         },
         {
           q: 'What do you need in order to give me a useful answer?',
