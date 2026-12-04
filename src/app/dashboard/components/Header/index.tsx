@@ -10,6 +10,10 @@ import { useLocale } from '@/app/context/LocaleContext';
 // cv-en.pdf), one PDF per locale. Regenerate and copy both when the CV changes.
 const CV_HREF = { es: '/cv.pdf', en: '/cv-en.pdf' } as const;
 
+// The CV's `tagline` (content.mjs), shown as the hero stack line and as the
+// colophon's Stack value. Copy it from the CV; do not shorten it here.
+const CV_TAGLINE = 'PHP/Symfony · Node.js/TypeScript · PostgreSQL';
+
 export default function Header() {
   const { t, locale } = useLocale();
   const c = t.colophon;
@@ -19,7 +23,7 @@ export default function Header() {
     { term: c.base, value: 'Almedina, ES' },
     { term: c.mode, value: c.modeValue },
     { term: c.experience, value: c.experienceValue },
-    { term: c.stack, value: 'PHP · Node · React' },
+    { term: c.stack, value: CV_TAGLINE },
     { term: c.languages, value: c.languagesValue },
   ];
 
@@ -45,7 +49,7 @@ export default function Header() {
 
             {/* The CV's headline stack, visible without reading a paragraph. */}
             <p className="font-mono text-small uppercase tracking-mono text-text-primary">
-              PHP/Symfony · Node.js · React/Next.js
+              {CV_TAGLINE}
             </p>
 
             <h2 className="font-serif text-[20px] sm:text-h2 lg:text-[34px] text-text-secondary max-w-[40ch] leading-tight">
