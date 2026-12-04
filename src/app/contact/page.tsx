@@ -4,7 +4,7 @@ import { dictionaries } from '@/app/i18n/dictionaries';
 
 const TITLE = 'Contacto | José Juan';
 const DESCRIPTION =
-  'Contacta con José Juan, Backend Developer abierto a nuevas oportunidades en remoto (abierto a reubicación), ' +
+  'Contacta con José Juan, Backend Developer, abierto a nuevas oportunidades en remoto o con reubicación, ' +
   'desde Almedina (Ciudad Real). Formulario, correo directo o llamada de 20 minutos. Respuesta en menos de 24 h.';
 
 export const metadata: Metadata = {
