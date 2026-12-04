@@ -10,16 +10,16 @@ import './globals.css';
 import { ChildrenProps } from './types';
 import { ViewportProvider } from './context/ViewportContext';
 
-const SITE_TITLE = 'José Juan Pérez — Full Stack Developer · PHP, Node, React';
+const SITE_TITLE = 'José Juan Pérez — Backend Developer · PHP, Node, React';
 const SITE_DESCRIPTION =
-  'Full Stack Developer con casi 5 años en PHP/Symfony, Node.js y React/Next.js. Facturación recurrente, cobros SEPA y testing de serie. Remoto desde España, abierto a híbrido.';
+  'Backend Developer con casi 5 años en PHP/Symfony, Node.js y React/Next.js. Facturación recurrente, cobros SEPA y testing de serie. Remoto desde España, abierto a reubicación.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://jjpg.dev'),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   keywords: [
-    'Full Stack Developer',
+    'Backend Developer',
     'PHP',
     'Symfony',
     'Node.js',
@@ -76,7 +76,7 @@ const jsonLd = {
   name: 'José Juan Pérez González',
   alternateName: 'JJPG',
   url: 'https://jjpg.dev',
-  jobTitle: 'Full Stack Developer',
+  jobTitle: 'Backend Developer',
   // Reuses SITE_DESCRIPTION so the JSON-LD blurb can't drift from the meta
   // description/og/twitter copy above.
   description: SITE_DESCRIPTION,

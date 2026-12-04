@@ -52,17 +52,17 @@ export const dictionaries = {
       experienceValue: 'casi 5 años',
       stack: 'Stack',
       mode: 'Modalidad',
-      modeValue: 'Remoto · híbrido',
+      modeValue: 'Remoto (abierto a reubicación)',
       languages: 'Idiomas',
       languagesValue: 'ES nativo · EN B2 (habla B1)',
     },
     hero: {
       availability: 'En remoto desde España',
       greeting: 'Hola, soy',
-      role: 'Full Stack Developer',
+      role: 'Backend Developer',
       tagline: 'Backend sólido, frontend en React y el testing de serie.',
       description:
-        'Casi 5 años de experiencia. Lo más reciente, en Grupie Labs: el motor de facturación recurrente de partners y los cobros SEPA con GoCardless. Antes, en The Knot Worldwide (más de 1M de visitas al mes): entregas con plazo cerrado (exportación contable a Sage 50, migración a GA4 en 2 meses) e integración backend con GraphQL, OpenSearch y RabbitMQ. Remoto desde España, abierto a híbrido.',
+        'Casi 5 años de experiencia. Lo más reciente, en Grupie Labs: el motor de facturación recurrente de partners y los cobros SEPA con GoCardless. Antes, en The Knot Worldwide (más de 1M de visitas al mes): entregas con plazo cerrado (exportación contable a Sage 50, migración a GA4 en 2 meses) e integración backend con GraphQL, OpenSearch y RabbitMQ. Remoto desde España, abierto a reubicación.',
       btnProjects: 'Ver proyectos',
       btnContact: 'Contactar',
       btnCV: 'Descargar CV',
@@ -262,9 +262,9 @@ export const dictionaries = {
       // worth its own page instead of a longer version of the home preview.
       categoryIntros: {
         'Back-End':
-          'Es donde más tiempo paso. En empresa: PHP/Symfony —mantener y evolucionar aplicaciones, incluido código en PHP 5.4—; Node.js con HapiJS, GraphQL y OpenSearch en The Knot Worldwide, donde diseñé e implementé mi parte de la integración backend de un proyecto transversal y creé resolvers en PayloadCMS; y Fastify junto a Symfony en Grupie Labs. En mis proyectos propios (Nexfit y Accounting Suite), NestJS es mi opción por defecto para una API nueva.',
+          'Es donde más tiempo paso. En empresa: PHP/Symfony —mantener y evolucionar aplicaciones, incluido código en PHP 5.4—; Node.js con HapiJS, GraphQL y OpenSearch en The Knot Worldwide, donde diseñé e implementé mi parte de la integración backend de un proyecto transversal y creé resolvers en PayloadCMS; y Fastify junto a Symfony en Grupie Labs. En mis proyectos propios (Rutana, antes Nexfit, y Caja), NestJS es mi opción por defecto para una API nueva.',
         'Front-End':
-          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. En The Knot Worldwide, en un proyecto de varios equipos con un plazo muy ajustado, añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, y participé en la migración de los componentes de un equipo a su nueva librería de diseño en Next.js. Fuera de la web, la app móvil de Nexfit está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
+          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. En The Knot Worldwide, en un proyecto de varios equipos con un plazo muy ajustado, añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, y participé en la migración de los componentes de un equipo a su nueva librería de diseño en Next.js. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
         'Bases de Datos':
           'PostgreSQL es mi base por defecto, con Prisma cuando el proyecto es TypeScript. La parte menos vistosa —y la que más problemas evita— es el modelado: en un SaaS multi-tenant como Vereda, decidir dónde vive el identificador de tenant condiciona todo lo que viene después. OpenSearch entró por la integración backend de un proyecto transversal en The Knot Worldwide.',
         Infraestructura:
@@ -367,7 +367,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Ponte en Contacto',
       subtitle:
-        'Estoy abierto a nuevas oportunidades como Full Stack Developer: en remoto desde Almedina (Ciudad Real), y abierto a híbrido. Escríbeme por el formulario, por correo directo o reserva media hora en mi calendario: lo que te resulte más cómodo.',
+        'Estoy abierto a nuevas oportunidades como Backend Developer: en remoto desde Almedina (Ciudad Real), y abierto a reubicación. Escríbeme por el formulario, por correo directo o reserva media hora en mi calendario: lo que te resulte más cómodo.',
       formTitle: 'Envíame un mensaje',
       calendlyTitle: '¿Prefieres hablar directamente? Reserva una llamada',
       calendlyDescription:
@@ -377,11 +377,11 @@ export const dictionaries = {
       faq: [
         {
           q: '¿Qué tipo de puesto estás buscando?',
-          a: 'Full Stack Developer, preferiblemente donde el backend pese tanto como el frontend. Donde más aporto es en producto que ya está en producción: entregas con plazo cerrado (la exportación contable a Sage 50, la migración a GA4 en 2 meses), integraciones de pagos y facturación, y funcionalidades completas de extremo a extremo con sus tests.',
+          a: 'Backend Developer. Donde más aporto es en producto que ya está en producción: entregas con plazo cerrado (la exportación contable a Sage 50, la migración a GA4 en 2 meses), integraciones de pagos y facturación, y funcionalidades completas de extremo a extremo con sus tests.',
         },
         {
           q: '¿Trabajas en remoto o presencial?',
-          a: 'Principalmente en remoto: vivo en Almedina (Ciudad Real). También estoy abierto a un híbrido si el proyecto y las condiciones lo justifican, y puedo desplazarme puntualmente para un arranque o un onboarding.',
+          a: 'Principalmente en remoto: vivo en Almedina (Ciudad Real). También estoy abierto a reubicarme si el proyecto y las condiciones lo justifican, y puedo desplazarme puntualmente para un arranque o un onboarding.',
         },
         {
           q: '¿En qué idiomas trabajas?',
@@ -399,8 +399,8 @@ export const dictionaries = {
     },
     contactInfo: {
       title: 'Información de Contacto',
-      subtitle: '¿Buscas un Full Stack Developer para tu equipo? ¡Hablemos!',
-      location: 'Almedina, Ciudad Real · Remoto o híbrido',
+      subtitle: '¿Buscas un Backend Developer para tu equipo? ¡Hablemos!',
+      location: 'Almedina, Ciudad Real · Remoto (abierto a reubicación)',
       emailLabel: 'Email',
       baseLabel: 'Base',
       responseLabel: 'Respuesta',
@@ -475,17 +475,17 @@ export const dictionaries = {
       experienceValue: 'nearly 5 years',
       stack: 'Stack',
       mode: 'Mode',
-      modeValue: 'Remote · hybrid',
+      modeValue: 'Remote (open to relocation)',
       languages: 'Languages',
       languagesValue: 'ES native · EN B2 (B1 speaking)',
     },
     hero: {
       availability: 'Remote from Spain',
       greeting: "Hi, I'm",
-      role: 'Full Stack Developer',
+      role: 'Backend Developer',
       tagline: 'Solid backend, React frontend and testing as standard.',
       description:
-        'Nearly 5 years of experience. Most recently, at Grupie Labs: the recurring partner billing engine and SEPA collections with GoCardless. Before that, at The Knot Worldwide (1M+ monthly visits): fixed-deadline deliveries (accounting export to Sage 50, GA4 migration in 2 months) and backend integration with GraphQL, OpenSearch and RabbitMQ. Remote from Spain, open to hybrid.',
+        'Nearly 5 years of experience. Most recently, at Grupie Labs: the recurring partner billing engine and SEPA collections with GoCardless. Before that, at The Knot Worldwide (1M+ monthly visits): fixed-deadline deliveries (accounting export to Sage 50, GA4 migration in 2 months) and backend integration with GraphQL, OpenSearch and RabbitMQ. Remote from Spain, open to relocation.',
       btnProjects: 'View projects',
       btnContact: 'Get in touch',
       btnCV: 'Download CV',
@@ -679,9 +679,9 @@ export const dictionaries = {
       } as Record<string, string>,
       categoryIntros: {
         'Back-End':
-          'This is where I spend most of my time. At work: PHP/Symfony — maintaining and evolving applications, PHP 5.4 included; Node.js with HapiJS, GraphQL and OpenSearch at The Knot Worldwide, where I designed and implemented my part of the backend integration of a cross-team project and created resolvers in PayloadCMS; and Fastify alongside Symfony at Grupie Labs. In my personal projects (Nexfit and Accounting Suite), NestJS is my default for a new API.',
+          'This is where I spend most of my time. At work: PHP/Symfony — maintaining and evolving applications, PHP 5.4 included; Node.js with HapiJS, GraphQL and OpenSearch at The Knot Worldwide, where I designed and implemented my part of the backend integration of a cross-team project and created resolvers in PayloadCMS; and Fastify alongside Symfony at Grupie Labs. In my personal projects (Rutana, formerly Nexfit, and Caja), NestJS is my default for a new API.',
         'Front-End':
-          'React with Next.js and TypeScript is where I build almost all of the visible product. At The Knot Worldwide, in a multi-team project with a very tight deadline, I added to another team\'s React application a new route with its page, reusable components and custom hooks, and took part in migrating a team\'s components to its new Next.js design library. Off the web, the Nexfit mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
+          'React with Next.js and TypeScript is where I build almost all of the visible product. At The Knot Worldwide, in a multi-team project with a very tight deadline, I added to another team\'s React application a new route with its page, reusable components and custom hooks, and took part in migrating a team\'s components to its new Next.js design library. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
         'Bases de Datos':
           'PostgreSQL is my default, with Prisma when the project is TypeScript. The least glamorous part — and the one that prevents the most pain — is modelling: in a multi-tenant SaaS like Vereda, deciding where the tenant identifier lives shapes everything that comes after. OpenSearch came in through the backend integration of a cross-team project at The Knot Worldwide.',
         Infraestructura:
@@ -784,7 +784,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Get in Touch',
       subtitle:
-        'I am open to new opportunities as a Full Stack Developer: remote from Almedina (Ciudad Real, Spain), and open to hybrid. Reach me through the form, by direct email, or book half an hour in my calendar — whichever suits you.',
+        'I am open to new opportunities as a Backend Developer: remote from Almedina (Ciudad Real, Spain), and open to relocation. Reach me through the form, by direct email, or book half an hour in my calendar — whichever suits you.',
       formTitle: 'Send me a message',
       calendlyTitle: 'Prefer to talk directly? Book a call',
       calendlyDescription:
@@ -794,11 +794,11 @@ export const dictionaries = {
       faq: [
         {
           q: 'What kind of role are you looking for?',
-          a: 'Full Stack Developer, ideally where the backend carries as much weight as the frontend. Where I add the most is on products already in production: fixed-deadline deliveries (the accounting export to Sage 50, the GA4 migration in 2 months), payment and billing integrations, and complete features built end to end with their tests.',
+          a: 'Backend Developer. Where I add the most is on products already in production: fixed-deadline deliveries (the accounting export to Sage 50, the GA4 migration in 2 months), payment and billing integrations, and complete features built end to end with their tests.',
         },
         {
           q: 'Do you work remotely or on-site?',
-          a: 'Primarily remote: I live in Almedina (Ciudad Real, Spain). I am also open to a hybrid setup when the project and the terms justify it, and I can travel occasionally for a kick-off or onboarding.',
+          a: 'Primarily remote: I live in Almedina (Ciudad Real, Spain). I am also open to relocating when the project and the terms justify it, and I can travel occasionally for a kick-off or onboarding.',
         },
         {
           q: 'Which languages do you work in?',
@@ -816,8 +816,8 @@ export const dictionaries = {
     },
     contactInfo: {
       title: 'Contact Information',
-      subtitle: "Looking for a Full Stack Developer for your team? Let's talk!",
-      location: 'Almedina, Ciudad Real, Spain · Remote or hybrid',
+      subtitle: "Looking for a Backend Developer for your team? Let's talk!",
+      location: 'Almedina, Ciudad Real, Spain · Remote (open to relocation)',
       emailLabel: 'Email',
       baseLabel: 'Based in',
       responseLabel: 'Response',

@@ -42,7 +42,7 @@ const find = (re: RegExp, skip?: (l: Leaf) => boolean) =>
 
 describe('CV alignment', () => {
   it('uses Backend Developer as the role, except in past positions', () => {
-    const past = (l: Leaf) => /^(es|en)\.experience\.entries\.\d+\.role$/.test(l.where);
+    const past = (l: Leaf) => /^(es|en)\.experience\.entries\.[^.]+\.role$/.test(l.where);
     expect(find(/Full Stack Developer/, past)).toEqual([]);
   });
 

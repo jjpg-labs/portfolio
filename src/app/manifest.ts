@@ -2,10 +2,10 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'José Juan — Full Stack Developer',
+    name: 'José Juan — Backend Developer',
     short_name: 'jjpg.dev',
     description:
-      'Full Stack Developer: PHP/Symfony, Node.js y React/Next.js. En remoto desde España.',
+      'Backend Developer: PHP/Symfony, Node.js y React/Next.js. En remoto desde España.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0E1014',
