@@ -1,6 +1,7 @@
 interface ProjectCardProps {
   num: number;
   name: string;
+  slug?: string;
   description: string;
   stack: string;
   status: string;
@@ -9,18 +10,19 @@ interface ProjectCardProps {
 export default function ProjectCard({
   num,
   name,
+  slug,
   description,
   stack,
   status,
 }: ProjectCardProps) {
   const numLabel = String(num).padStart(2, '0');
-  const slug = name.toLowerCase().replace(/\s+/g, '-');
+  const marker = slug ?? name.toLowerCase().replace(/\s+/g, '-');
 
   return (
     <article className="border border-border rounded-md overflow-hidden bg-bg-surface flex flex-col hover:border-border-strong transition-colors">
       <div className="flex items-center justify-between px-4 pt-3 pb-2 border-b border-border-subtle">
         <span className="font-mono text-mono-label uppercase text-text-muted">
-          // {slug}
+          // {marker}
         </span>
         <span className="font-mono text-mono-label uppercase text-text-muted">
           {numLabel}

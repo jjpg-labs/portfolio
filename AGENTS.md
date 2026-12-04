@@ -102,7 +102,7 @@ Standalone — no cross-repo dependencies.
   queries by Spanish text.
 
 ### Add / edit a project
-1. Structural data → `src/app/projects/data.ts` (`PROJECTS[]`): id, title,
+1. Structural data → `src/app/projects/data.ts` (`PROJECTS[]`): id,
    technologies, role, imageCover, links, `status`
    (`beta`/`live-demo`/`in-dev`/`production`), optional `screenshots`.
    Optional `repoPrivate` hides `linkRepo`/`linkRepo2` in `ProjectCard` and
@@ -112,7 +112,7 @@ Standalone — no cross-repo dependencies.
    the subset in `FEATURED_IDS`, which must also lead `PROJECTS` in the same
    order so a project keeps its number on both pages (a test enforces it), and
    only projects with a public demo (another test).
-2. Copy → `dictionaries.projectCopy.<id>` (`home` / `full` / `outcome`) in **both**
+2. Copy → `dictionaries.projectCopy.<id>` (`title` / `home` / `full` / `outcome` / `stack`) in **both**
    `es` and `en`. Never key project copy by array index.
 3. Cover art → `public/img/<pN>.svg`, 600×450, dark editorial system (gradient
    `#0E1014→#15171C`, hairlines at y=56/394, serif italic title and a 16 px

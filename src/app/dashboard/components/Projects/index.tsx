@@ -36,6 +36,7 @@ export default function Projects() {
             <ProjectCard
               key={project.id}
               num={idx + 1}
+              slug={project.id}
               name={copy[project.id]?.title ?? project.id}
               description={copy[project.id]?.home ?? ''}
               stack={project.technologies.join(', ')}

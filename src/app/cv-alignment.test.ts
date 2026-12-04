@@ -24,15 +24,21 @@ const all: Leaf[] = [];
 (['es', 'en'] as const).forEach((locale) =>
   leaves(dictionaries[locale], [locale], all, 'dictionaries.ts')
 );
-['layout.tsx', 'manifest.ts', 'opengraph-image.tsx', 'contact/page.tsx', 'projects/data.ts'].forEach(
-  (f) => {
-    all.push({
-      file: f,
-      where: f,
-      text: fs.readFileSync(path.join(__dirname, f), 'utf8'),
-    });
-  }
-);
+[
+  'layout.tsx',
+  'manifest.ts',
+  'opengraph-image.tsx',
+  'contact/page.tsx',
+  'projects/data.ts',
+  '../../public/img/p1.svg',
+  '../../public/img/p3.svg',
+].forEach((f) => {
+  all.push({
+    file: f,
+    where: f,
+    text: fs.readFileSync(path.join(__dirname, f), 'utf8'),
+  });
+});
 
 const find = (re: RegExp, skip?: (l: Leaf) => boolean) =>
   all
@@ -42,7 +48,8 @@ const find = (re: RegExp, skip?: (l: Leaf) => boolean) =>
 
 describe('CV alignment', () => {
   it('uses Backend Developer as the role, except in past positions', () => {
-    const past = (l: Leaf) => /^(es|en)\.experience\.entries\.[^.]+\.role$/.test(l.where);
+    const past = (l: Leaf) =>
+      /^(es|en)\.experience\.entries\.[^.]+\.role$/.test(l.where);
     expect(find(/Full Stack Developer/, past)).toEqual([]);
   });
 
@@ -56,8 +63,12 @@ describe('CV alignment', () => {
   });
 
   it('states the work mode as in the CV', () => {
-    expect(dictionaries.es.colophon.modeValue).toBe('Remoto (abierto a reubicación)');
-    expect(dictionaries.en.colophon.modeValue).toBe('Remote (open to relocation)');
+    expect(dictionaries.es.colophon.modeValue).toBe(
+      'Remoto (abierto a reubicación)'
+    );
+    expect(dictionaries.en.colophon.modeValue).toBe(
+      'Remote (open to relocation)'
+    );
   });
 
   it('never says Accounting Suite', () => {
