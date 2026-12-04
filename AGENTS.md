@@ -38,14 +38,14 @@ src/app/
 ├── opengraph-image.tsx  # OG image, static at build: paper + Instrument Serif (TTF in assets/fonts, OFL)
 ├── page.tsx             # Home — composes dashboard/components sections
 └── globals.css          # Design tokens (CSS vars) + Tailwind layers
-public/cv.pdf, cv-en.pdf # Fullstack CV from ~/Documentos/CV (content.mjs); copy both again when the CV changes
+public/cv.pdf, cv-en.pdf # CV (cv-es.pdf → cv.pdf, cv-en.pdf) from ~/Documentos/CV (content.mjs); copy both again when the CV changes
 ```
 
 The **home page** (`page.tsx`) and the standalone pages (`/projects`, `/skills`) share content: the home renders condensed section previews from `dashboard/components/*`, the standalone pages render the full versions. The `/services` route was removed when the site moved to job search; its copy (`servicesPage`, `dashboardServices`) stays in the dictionaries, unrendered.
 
 Every section uses the same box: horizontal padding on the outer element (`px-4 sm:px-8 lg:px-14`) and `max-w-7xl mx-auto` inside. Navigation and footer follow it too, so the logo lines up with the content.
 
-The experience copy comes from the CV (`~/Documentos/CV/content.mjs`, fullstack variant) and the decisions in the vault (`busqueda-empleo/revision-hitos-2026-10.md`). Change the CV first, then copy here.
+The experience copy comes from the CV (`~/Documentos/CV/content.mjs`; one CV per language since 2026-12-04) and the decisions in the vault (`busqueda-empleo/revision-hitos-2026-10.md`). Change the CV first, then copy here.
 
 ---
 

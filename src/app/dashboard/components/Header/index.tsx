@@ -6,8 +6,8 @@ import { LiveDot } from '@/app/components/LiveDot';
 import { AccentWord } from '@/app/components/AccentWord';
 import { useLocale } from '@/app/context/LocaleContext';
 
-// The fullstack CV generated from ~/Documentos/CV/content.mjs, one PDF per
-// locale. Regenerate and copy both when the CV changes.
+// The CV generated from ~/Documentos/CV/content.mjs (cv-es.pdf → cv.pdf,
+// cv-en.pdf), one PDF per locale. Regenerate and copy both when the CV changes.
 const CV_HREF = { es: '/cv.pdf', en: '/cv-en.pdf' } as const;
 
 export default function Header() {
