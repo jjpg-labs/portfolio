@@ -20,7 +20,7 @@
   <line x1="356" y1="246" x2="356" y2="178" stroke="#FF5C2E" stroke-width="1.5" opacity="0.5"/>
   <circle cx="356" cy="178" r="5.5" fill="#FF5C2E"/>
 
-  <text x="300" y="295" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="48" fill="#E6E6E6" text-anchor="middle">Nexfit</text>
+  <text x="300" y="295" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="48" fill="#E6E6E6" text-anchor="middle">Rutana</text>
   <text x="300" y="334" font-family="ui-monospace, monospace" font-size="16" fill="#8A8B90" letter-spacing="3" text-anchor="middle">MULTI-REPO · OFFLINE-FIRST</text>
 
   <line x1="0" y1="394" x2="600" y2="394" stroke="#23262C"/>

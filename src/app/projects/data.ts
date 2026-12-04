@@ -22,7 +22,6 @@ export interface ProjectScreenshot {
 
 export interface ProjectMeta {
   id: string;
-  title: string;
   technologies: string[];
   role: 'Front-End' | 'Back-End' | 'Full-Stack';
   imageCover: string;
@@ -41,7 +40,6 @@ export interface ProjectMeta {
 export const PROJECTS: ProjectMeta[] = [
   {
     id: 'accounting',
-    title: 'Accounting Suite',
     technologies: [
       'NestJS',
       'PostgreSQL',
@@ -67,7 +65,6 @@ export const PROJECTS: ProjectMeta[] = [
   },
   {
     id: 'curio',
-    title: 'Curio',
     technologies: [
       'Next.js 16',
       'Prisma',
@@ -99,7 +96,6 @@ export const PROJECTS: ProjectMeta[] = [
   },
   {
     id: 'vereda',
-    title: 'Vereda',
     technologies: [
       'Next.js 16',
       'PostgreSQL',
@@ -132,7 +128,6 @@ export const PROJECTS: ProjectMeta[] = [
   },
   {
     id: 'nexfit',
-    title: 'Nexfit',
     technologies: [
       'NestJS',
       'Next.js 16',
@@ -152,21 +147,20 @@ export const PROJECTS: ProjectMeta[] = [
     screenshots: [
       {
         src: '/img/shots/nexfit-1.webp',
-        alt: 'Panel del entrenador de Nexfit: clientes activos, sesiones del día y adherencia media',
+        alt: 'Panel del entrenador de Rutana (antes Nexfit): clientes activos, sesiones del día y adherencia media',
       },
       {
         src: '/img/shots/nexfit-2.webp',
-        alt: 'Ficha de cliente en Nexfit: métricas de sesiones, datos personales y plan asignado',
+        alt: 'Ficha de cliente en Rutana (antes Nexfit): métricas de sesiones, datos personales y plan asignado',
       },
       {
         src: '/img/shots/nexfit-3.webp',
-        alt: 'Progreso del cliente en Nexfit: gráficas de recuperación, bienestar y adherencia',
+        alt: 'Progreso del cliente en Rutana (antes Nexfit): gráficas de recuperación, bienestar y adherencia',
       },
     ],
   },
   {
     id: 'medina',
-    title: 'Medina Roja BTT',
     technologies: [
       'Next.js 16',
       'Leaflet',

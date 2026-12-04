@@ -14,13 +14,14 @@ export default function ProjectCard({
   status,
 }: ProjectCardProps) {
   const numLabel = String(num).padStart(2, '0');
-  const slug = name.toLowerCase().replace(/\s+/g, '-');
+  // Marker from the visible name, without the parenthesis: «Rutana (antes Nexfit)» → rutana.
+  const marker = name.replace(/\s*\(.*\)/, '').trim().toLowerCase().replace(/\s+/g, '-');
 
   return (
     <article className="border border-border rounded-md overflow-hidden bg-bg-surface flex flex-col hover:border-border-strong transition-colors">
       <div className="flex items-center justify-between px-4 pt-3 pb-2 border-b border-border-subtle">
         <span className="font-mono text-mono-label uppercase text-text-muted">
-          // {slug}
+          // {marker}
         </span>
         <span className="font-mono text-mono-label uppercase text-text-muted">
           {numLabel}

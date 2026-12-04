@@ -10,7 +10,7 @@ export default function Projects() {
   const { title, subtitle, seeAll } = t.dashboardProjects;
   const copy = t.projectCopy as Record<
     string,
-    { home: string; full: string; outcome: string }
+    { title: string; home: string; full: string; outcome: string }
   >;
   const statusLabels = t.projectsPage.status;
 
@@ -36,7 +36,7 @@ export default function Projects() {
             <ProjectCard
               key={project.id}
               num={idx + 1}
-              name={project.title}
+              name={copy[project.id]?.title ?? project.id}
               description={copy[project.id]?.home ?? ''}
               stack={project.technologies.join(', ')}
               status={statusLabels[STATUS_LABEL_KEY[project.status]]}
