@@ -30,11 +30,25 @@ describe('ProjectsPage', () => {
       expect(cards).toHaveLength(5);
       // The home's featured projects first, in the same order, so the
       // numbering matches between / and /projects.
-      expect(cards[0]).toHaveTextContent('Accounting Suite');
+      expect(cards[0]).toHaveTextContent('Caja');
       expect(cards[1]).toHaveTextContent('Curio');
       expect(cards[2]).toHaveTextContent('Vereda');
-      expect(cards[3]).toHaveTextContent('Nexfit');
+      expect(cards[3]).toHaveTextContent('Rutana (antes Nexfit)');
       expect(cards[4]).toHaveTextContent('Medina Roja BTT');
+    });
+  });
+
+  describe('in English', () => {
+    beforeEach(() => window.localStorage.setItem('locale', 'en'));
+    afterEach(() => window.localStorage.clear());
+
+    it('names the projects as the CV does', async () => {
+      renderWithLocale(<ProjectsPage />);
+      await waitFor(() => {
+        const cards = screen.getAllByTestId('project-card');
+        expect(cards[0]).toHaveTextContent('Caja');
+        expect(cards[3]).toHaveTextContent('Rutana (formerly Nexfit)');
+      });
     });
   });
 });

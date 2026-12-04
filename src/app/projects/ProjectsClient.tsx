@@ -5,6 +5,7 @@ import { useLocale } from '@/app/context/LocaleContext';
 import { PROJECTS, ProjectMeta } from './data';
 
 export interface Project extends ProjectMeta {
+  title: string;
   shortDescription: string;
   outcome?: string;
   stackNote?: string;
@@ -12,7 +13,7 @@ export interface Project extends ProjectMeta {
 
 type ProjectCopy = Record<
   string,
-  { home: string; full: string; outcome: string; stack: string }
+  { title: string; home: string; full: string; outcome: string; stack: string }
 >;
 
 export default function ProjectsClient() {
@@ -22,6 +23,7 @@ export default function ProjectsClient() {
 
   const projects: Project[] = PROJECTS.map((base) => ({
     ...base,
+    title: copy[base.id]?.title ?? base.id,
     shortDescription: copy[base.id]?.full ?? '',
     outcome: copy[base.id]?.outcome || undefined,
     stackNote: copy[base.id]?.stack || undefined,

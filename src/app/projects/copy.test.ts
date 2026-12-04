@@ -3,7 +3,7 @@ import { dictionaries } from '@/app/i18n/dictionaries';
 
 type Copy = Record<
   string,
-  { home: string; full: string; outcome: string; stack: string }
+  { title: string; home: string; full: string; outcome: string; stack: string }
 >;
 
 // Project copy is keyed by id and lives outside `data.ts`, so a project can be
@@ -12,7 +12,7 @@ type Copy = Record<
 // for as long as it stayed ''. These tests make that a failing build instead.
 describe('project copy', () => {
   const locales = ['es', 'en'] as const;
-  const fields = ['home', 'full', 'outcome', 'stack'] as const;
+  const fields = ['title', 'home', 'full', 'outcome', 'stack'] as const;
 
   locales.forEach((locale) => {
     describe(locale, () => {

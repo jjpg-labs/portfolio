@@ -47,6 +47,17 @@ describe('HomePage', () => {
     ).toBeInTheDocument();
   });
 
+  it('shows the CV stack in the hero line and in the colophon', () => {
+    renderWithProviders(<HomePage />);
+    expect(
+      screen.getAllByText('PHP/Symfony · Node.js/TypeScript · PostgreSQL')
+    ).toHaveLength(2);
+    expect(screen.getAllByText('Backend Developer').length).toBeGreaterThan(0);
+    expect(
+      screen.getByText('Remoto (abierto a reubicación)')
+    ).toBeInTheDocument();
+  });
+
   it('renders the availability badge', () => {
     renderWithProviders(<HomePage />);
     const matches = screen.getAllByText(/en remoto desde españa/i);
@@ -178,10 +189,10 @@ describe('HomePage', () => {
     expect(
       screen.getByText(/proyectos personales, de punta a punta/i)
     ).toBeInTheDocument();
-    expect(screen.getByText('Accounting Suite')).toBeInTheDocument();
+    expect(screen.getByText('Caja')).toBeInTheDocument();
     expect(screen.getByText('Curio')).toBeInTheDocument();
     expect(screen.getByText('Vereda')).toBeInTheDocument();
-    expect(screen.getByText('Nexfit')).toBeInTheDocument();
+    expect(screen.getByText('Rutana (antes Nexfit)')).toBeInTheDocument();
   });
 
   it('renders the "Ver Todos los Proyectos" link', () => {

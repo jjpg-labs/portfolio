@@ -147,6 +147,7 @@ export const dictionaries = {
     },
     projectCopy: {
       nexfit: {
+        title: 'Rutana (antes Nexfit)',
         home: 'SaaS para entrenadores personales: panel web, app móvil offline-first y API REST. Planes de entrenamiento, sesiones registradas serie a serie, check-ins y seguimiento de progreso.',
         full: 'SaaS multi-repo para entrenadores personales: panel web, app móvil offline-first (WatermelonDB) y API REST. El entrenador monta los planes por bloques, semanas y días; el cliente los sigue en el móvil y apunta cada serie. Check-ins semanales, progreso y avisos de clientes en riesgo. En uso real con un entrenador y sus clientes desde septiembre de 2026, sobre infra propia self-host (Coolify) con PostgreSQL + Cloudflare R2.',
         outcome:
@@ -155,6 +156,7 @@ export const dictionaries = {
           'Tres repos contra una misma base PostgreSQL con Prisma: API en NestJS, panel en Next.js y app en Expo. La app escribe en local con WatermelonDB y sincroniza después, para que una sesión pueda registrarse sin cobertura. Los archivos van a Cloudflare R2, no al servidor.',
       },
       vereda: {
+        title: 'Vereda',
         home: 'SaaS no-code para organizadores de pruebas deportivas: web pública, panel admin, dominio propio. Multi-tenant.',
         full: 'Plataforma SaaS no-code para organizadores de pruebas deportivas: web pública del evento, panel de administración, dominio propio y gestión multi-tenant. Sobre infra propia self-host con PostgreSQL + Cloudflare R2.',
         outcome:
@@ -163,6 +165,7 @@ export const dictionaries = {
           'Multi-tenant desde el primer día: cada organizador tiene su evento, su panel y su dominio sobre la misma instancia. El enrutado se decide por el Host de la petición —ruta, subdominio o dominio propio—, así que dar de alta el dominio de un cliente no implica desplegar nada nuevo: es una entrada más apuntando al mismo sitio.',
       },
       medina: {
+        title: 'Medina Roja BTT',
         home: 'Landing oficial del II Desafío Medina Roja BTT: información del evento y recorridos GPX en mapa interactivo.',
         full: 'Landing oficial del II Desafío Medina Roja BTT (2 modalidades, 30 y 50 km, 4 jul 2026). Información del evento, recorridos GPX renderizados en mapa Leaflet interactivo, desplegado en Vercel.',
         outcome:
@@ -171,6 +174,7 @@ export const dictionaries = {
           'Los recorridos son ficheros GPX reales renderizados sobre un mapa Leaflet interactivo, no imágenes: lo que ve el ciclista es el trazado que se va a rodar. Sitio estático, desplegado en Vercel.',
       },
       accounting: {
+        title: 'Caja',
         home: 'App de contabilidad para pequeños negocios: REST API en NestJS + dashboard Next.js con transacciones, presupuestos, movimientos recurrentes e informes diarios.',
         full: 'App de contabilidad para pequeños negocios con demo en vivo (solo lectura) en demo-accounting.jjpg.dev. REST API en NestJS + dashboard Next.js con transacciones, informes diarios, presupuestos y movimientos recurrentes.',
         outcome:
@@ -179,6 +183,7 @@ export const dictionaries = {
           'API y cliente separados —NestJS y Next.js— con Zod validando la entrada y JWT entre ambos. La demo pública corre en modo solo lectura contra su propia base con datos sintéticos: enseñar el producto no debería exponer los datos de nadie.',
       },
       curio: {
+        title: 'Curio',
         home: 'Plataforma educativa gamificada para niños 3–14: programación, matemáticas y ciencias con lecciones interactivas, retos, logros y progresión estilo videojuego.',
         full: 'Plataforma educativa gamificada para niños de 3–14 años: programación, matemáticas y ciencias con lecciones interactivas, editor de código, desafíos, logros y progresión estilo videojuego.',
         outcome:
@@ -566,6 +571,7 @@ export const dictionaries = {
     },
     projectCopy: {
       nexfit: {
+        title: 'Rutana (formerly Nexfit)',
         home: 'SaaS for personal trainers: web dashboard, offline-first mobile app and REST API. Training plans, sessions logged set by set, check-ins and progress tracking.',
         full: 'Multi-repo SaaS for personal trainers: web dashboard, offline-first mobile app (WatermelonDB) and REST API. The trainer builds plans by blocks, weeks and days; the client follows them on their phone and logs every set. Weekly check-ins, progress and at-risk client alerts. In real use with a trainer and their clients since September 2026, on self-hosted infra (Coolify) with PostgreSQL + Cloudflare R2.',
         outcome:
@@ -574,6 +580,7 @@ export const dictionaries = {
           'Three repos against one PostgreSQL database with Prisma: a NestJS API, a Next.js dashboard and an Expo app. The app writes locally with WatermelonDB and syncs later, so a session can be logged with no signal. Files go to Cloudflare R2, not to the server.',
       },
       vereda: {
+        title: 'Vereda',
         home: 'No-code SaaS for sports event organizers: public website, admin panel, custom domain. Multi-tenant.',
         full: 'No-code SaaS platform for sports event organizers: public event website, admin panel, custom domain and multi-tenant management. Running on self-hosted infra with PostgreSQL + Cloudflare R2.',
         outcome:
@@ -582,6 +589,7 @@ export const dictionaries = {
           'Multi-tenant from day one: every organizer gets their event, their panel and their domain on the same instance. Routing is decided from the request Host — path, subdomain or the tenant\'s own domain — so onboarding a client domain deploys nothing new: it is one more entry pointing at the same instance.',
       },
       medina: {
+        title: 'Medina Roja BTT',
         home: 'Official landing for the II Medina Roja BTT challenge: event info and GPX routes on an interactive map.',
         full: 'Official landing site for the II Medina Roja BTT mountain bike challenge (2 routes, 30 and 50 km, Jul 4, 2026). Event info, interactive GPX track viewer with Leaflet, deployed on Vercel.',
         outcome:
@@ -590,6 +598,7 @@ export const dictionaries = {
           'The routes are real GPX files rendered on an interactive Leaflet map, not images: what a rider sees is the track they will actually ride. Static site, deployed on Vercel.',
       },
       accounting: {
+        title: 'Caja',
         home: 'Accounting app for small businesses: NestJS REST API + Next.js dashboard with transactions, budgets, recurring entries and daily reports.',
         full: 'Accounting app for small businesses with a read-only live demo at demo-accounting.jjpg.dev. NestJS REST API + Next.js dashboard with daily reports, transactions, budgets and recurring entries.',
         outcome:
@@ -598,6 +607,7 @@ export const dictionaries = {
           'API and client kept separate — NestJS and Next.js — with Zod validating input and JWT between the two. The public demo runs read-only against its own database of synthetic data: showing the product should never expose anyone\'s books.',
       },
       curio: {
+        title: 'Curio',
         home: 'Gamified educational platform for children aged 3–14: coding, maths and science through interactive lessons, challenges, achievements and video-game-style progression.',
         full: 'Gamified educational platform for children aged 3–14: coding, maths and science through interactive lessons, a code editor, challenges, achievements and video-game-style progression.',
         outcome:
