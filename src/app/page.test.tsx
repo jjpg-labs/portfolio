@@ -195,6 +195,14 @@ describe('HomePage', () => {
     expect(screen.getByText('Rutana (antes Nexfit)')).toBeInTheDocument();
   });
 
+  it('marks each featured project with its visible name, not the old id', () => {
+    renderWithProviders(<HomePage />);
+    expect(screen.getByText('// caja')).toBeInTheDocument();
+    expect(screen.getByText('// rutana')).toBeInTheDocument();
+    expect(screen.queryByText('// accounting')).not.toBeInTheDocument();
+    expect(screen.queryByText('// nexfit')).not.toBeInTheDocument();
+  });
+
   it('renders the "Ver Todos los Proyectos" link', () => {
     renderWithProviders(<HomePage />);
     expect(
