@@ -10,6 +10,9 @@ const customJestConfig = {
 
   testEnvironment: 'jest-environment-jsdom',
 
+  // Run dirs hold worktree copies of the repo (.claude/runs/*/wt-*); not tests of this tree.
+  testPathIgnorePatterns: ['/node_modules/', '<rootDir>/.claude/'],
+
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
     '^@components/(.*)$': '<rootDir>/src/components/$1',

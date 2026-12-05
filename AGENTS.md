@@ -104,7 +104,7 @@ Standalone — no cross-repo dependencies.
 ### Add / edit a project
 1. Structural data → `src/app/projects/data.ts` (`PROJECTS[]`): id,
    technologies, role, imageCover, links, `status`
-   (`beta`/`live-demo`/`in-dev`/`production`), optional `screenshots`.
+   (`beta`/`live-demo`/`in-use`/`on-hold`), optional `screenshots`.
    Optional `repoPrivate` hides `linkRepo`/`linkRepo2` in `ProjectCard` and
    shows `projectsPage.privateRepo` («Repositorio privado») instead; keep the
    URLs in the data. Optional `liveNofollow` marks the live link

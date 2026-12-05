@@ -71,6 +71,12 @@ describe('HomePage', () => {
     expect(screen.getByText(/^modalidad$/i)).toBeInTheDocument();
   });
 
+  it('shows the CV status of Rutana and Vereda on the home', () => {
+    renderWithProviders(<HomePage />);
+    expect(screen.getAllByText('En uso real').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('En pausa').length).toBeGreaterThan(0);
+  });
+
   it('renders the introduction paragraph', () => {
     renderWithProviders(<HomePage />);
     expect(

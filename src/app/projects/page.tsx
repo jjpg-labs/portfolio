@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGE, OG_SHARED } from '@/app/site-metadata';
 import ProjectsClient from './ProjectsClient';
 
 const TITLE = 'Proyectos | José Juan';
@@ -11,9 +12,16 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: 'https://jjpg.dev/projects' },
   openGraph: {
+    ...OG_SHARED,
     title: TITLE,
     description: DESCRIPTION,
     url: 'https://jjpg.dev/projects',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
   },
 };
 

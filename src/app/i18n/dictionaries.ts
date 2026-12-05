@@ -108,13 +108,13 @@ export const dictionaries = {
           dates: 'Dic 2025 – Oct 2026',
           bullets: [
             'Desarrollo del producto core en PHP/Symfony y Next.js/React.',
-            'Diseñé e implementé el motor de facturación recurrente de partners: ciclo diario de contratos, prorrateo de cancelaciones y recuperación ante fallos.',
+            'Diseñé e implementé en PHP/Symfony el motor de facturación recurrente de partners: ciclo diario de contratos, prorrateo de cancelaciones, reglas de mínimos y recuperación ante fallos.',
             'Desarrollo de servicios backend para clientes externos con Fastify y PostgreSQL.',
-            'Ayudé en la integración de la pasarela de pagos Lemonway (wallets, domiciliaciones, webhooks y KYC) e integré GoCardless para automatizar los cobros SEPA.',
-            'Desarrollé de extremo a extremo el RSVP de eventos y, del resto de la funcionalidad de eventos, el frontend: editor y página pública, lista de invitados, modelo de encuesta e internacionalización en/es/fr.',
-            'Creé dos librerías internas: media-url (imágenes con imgproxy) y ledgers (contabilidad y facturación con integración de Holded).',
+            'Integré GoCardless para automatizar los cobros SEPA. En la integración de la pasarela de pagos Lemonway me encargué de los webhooks y el KYC.',
+            'Desarrollé de extremo a extremo el RSVP de eventos y el frontend del resto del módulo: editor, página pública, lista de invitados, modelo de encuesta e internacionalización en/es/fr.',
+            'Creé dos librerías internas, ledgers (contabilidad y facturación con integración de Holded) y media-url (imágenes con imgproxy).',
             'En los proyectos de frontend, que no tenían tests, implanté la práctica de testing y llevé la cobertura de 0 % a más del 75 %; además, monté desde cero la suite e2e con Playwright.',
-            'Implementación de flujos de desarrollo asistidos por IA con verificación en varias capas: revisión automatizada por un agente independiente, revisión manual y code review del equipo antes de integrar.',
+            'Empecé a usar por mi cuenta un flujo de desarrollo con IA (agente revisor independiente, revisión manual y code review antes de integrar), se lo enseñé al equipo y acabamos usándolo todos.',
           ],
         },
         theknot: {
@@ -122,11 +122,11 @@ export const dictionaries = {
           dates: 'Nov 2022 – Nov 2025',
           bullets: [
             'Producto con más de 1M de visitas/mes en más de 10 países, en una organización de +40 personas en tecnología y un equipo de 6 a 10.',
-            'En un proyecto de varios equipos con un plazo muy ajustado, me encargué de la parte web: añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, siguiendo las convenciones del proyecto.',
             'Diseñé e implementé parte de la integración backend de un proyecto transversal (HapiJS, GraphQL y OpenSearch sobre un índice de millones de documentos). En una arquitectura de más de 8 servicios comunicados por colas de RabbitMQ, añadí listeners con sus endpoints y esquemas, y creé resolvers GraphQL en PayloadCMS.',
+            'Planifiqué y ejecuté la migración de Universal Analytics a GA4 cumpliendo el plazo límite impuesto por Google, en 2 meses y sin cortes en los informes de negocio.',
+            'Con el CTO, automaticé la exportación contable B2B/B2C hacia Sage 50, eliminando más de 10 horas mensuales de trabajo manual y los errores de carga.',
             'Desarrollé funcionalidades detrás de feature flags y las validé con experimentos A/B en el gestor interno de la empresa.',
-            'Planifiqué y ejecuté la migración de Universal Analytics a GA4 cumpliendo el plazo límite impuesto por Google, en 2 meses y sin pérdida de continuidad en el reporting de negocio.',
-            'Automaticé la exportación contable B2B/B2C hacia Sage 50, eliminando más de 10 horas mensuales de trabajo manual y los errores de carga.',
+            'En proyectos con poca cobertura, añadí tests en la parte que tocaba (PHPUnit en PHP, Jest en JavaScript) y tests e2e con Playwright en un repositorio de e2e ya montado.',
           ],
         },
         tigloo: {
@@ -134,7 +134,7 @@ export const dictionaries = {
           dates: 'Dic 2021 – Oct 2022',
           bullets: [
             'Propuse e implementé el primer pipeline de CI/CD en GitLab de la empresa, sustituyendo un despliegue manual que exigía repetir el cambio a mano en 4 máquinas desde 4 terminales simultáneas.',
-            'Mantenimiento y evolución de aplicaciones de una empresa de derechos musicales en PHP 5.4/5.5 y 7.4 con Symfony y AngularJS.',
+            'Mantuve y amplié aplicaciones de una empresa de derechos musicales en PHP 5.4/5.5 y 7.4 con Symfony y AngularJS.',
             'Diseñé, desarrollé y puse en producción, en solitario, un endpoint de recepción de datos de consumo musical de terceros, con autenticación por token de corta expiración.',
           ],
         },
@@ -175,8 +175,8 @@ export const dictionaries = {
       },
       accounting: {
         title: 'Caja',
-        home: 'App de contabilidad para pequeños negocios: REST API en NestJS + dashboard Next.js con transacciones, presupuestos, movimientos recurrentes e informes diarios.',
-        full: 'App de contabilidad para pequeños negocios con demo en vivo (solo lectura) en demo-accounting.jjpg.dev. REST API en NestJS + dashboard Next.js con transacciones, informes diarios, presupuestos y movimientos recurrentes.',
+        home: 'App de contabilidad para pequeños negocios: REST API en NestJS + dashboard Next.js con transacciones, presupuestos, movimientos recurrentes e informes diarios. En uso propio.',
+        full: 'App de contabilidad para pequeños negocios con demo en vivo (solo lectura) en demo-accounting.jjpg.dev. REST API en NestJS + dashboard Next.js con transacciones, informes diarios, presupuestos y movimientos recurrentes. En uso propio.',
         outcome:
           'Pequeños negocios sin visibilidad de su día a día contable → dashboard con demo en vivo: transacciones, informes, presupuestos y recurrentes.',
         stack:
@@ -247,9 +247,9 @@ export const dictionaries = {
       coverAlt: 'Portada del proyecto',
       status: {
         beta: 'Beta',
-        inDev: 'En desarrollo',
+        inUse: 'En uso real',
         liveDemo: 'Demo en vivo',
-        production: 'En producción',
+        onHold: 'En pausa',
       },
     },
     skillsPage: {
@@ -269,11 +269,11 @@ export const dictionaries = {
         'Back-End':
           'Es donde más tiempo paso. En empresa: PHP/Symfony —mantener y evolucionar aplicaciones, incluido código en PHP 5.4—; Node.js con HapiJS, GraphQL y OpenSearch en The Knot Worldwide, donde diseñé e implementé mi parte de la integración backend de un proyecto transversal y creé resolvers en PayloadCMS; y Fastify junto a Symfony en Grupie Labs. En mis proyectos propios (Rutana, antes Nexfit, y Caja), NestJS es mi opción por defecto para una API nueva.',
         'Front-End':
-          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. En The Knot Worldwide, en un proyecto de varios equipos con un plazo muy ajustado, añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, y participé en la migración de los componentes de un equipo a su nueva librería de diseño en Next.js. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
+          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
         'Bases de Datos':
           'PostgreSQL es mi base por defecto, con Prisma cuando el proyecto es TypeScript. La parte menos vistosa —y la que más problemas evita— es el modelado: en un SaaS multi-tenant como Vereda, decidir dónde vive el identificador de tenant condiciona todo lo que viene después. OpenSearch entró por la integración backend de un proyecto transversal en The Knot Worldwide.',
         Infraestructura:
-          'Lo suficiente para llevar a producción lo que construyo y mantenerlo vivo. Docker en todos los proyectos; Playwright para las pruebas que de verdad detectan regresiones (en Grupie Labs monté desde cero la suite e2e). RabbitMQ lo he usado en una arquitectura de más de 8 servicios ya montada, donde añadí listeners con sus endpoints y esquemas. En Tigloo propuse e implementé el primer pipeline de CI/CD de la empresa. Kubernetes, AWS y Terraform aparecen en el contexto de proyectos en los que he trabajado: los he visto y tocado, pero no los ofrezco como especialidad.',
+          'Lo suficiente para llevar a producción lo que construyo y mantenerlo vivo. Playwright para las pruebas que de verdad detectan regresiones (en Grupie Labs monté desde cero la suite e2e). RabbitMQ lo he usado en una arquitectura de más de 8 servicios ya montada, donde añadí listeners con sus endpoints y esquemas. En Tigloo propuse e implementé el primer pipeline de CI/CD de la empresa. Kubernetes, AWS y Terraform aparecen en el contexto de proyectos en los que he trabajado: los he visto y tocado, pero no los ofrezco como especialidad.',
         'IA / LLMs':
           'Uso IA dentro del ciclo de desarrollo, no como adorno: Claude Code en el día a día —en Grupie Labs, con revisión automatizada por un agente independiente y code review del equipo antes de integrar— y la Claude API cuando la funcionalidad la necesita de verdad.',
       } as Record<string, string>,
@@ -285,7 +285,7 @@ export const dictionaries = {
       },
       levelNote: {
         title: 'Cómo leer estos niveles',
-        body: 'Reservo «Experto» para lo que he llevado a producción varias veces y sé depurar cuando falla de madrugada. «Avanzado» es trabajo real y continuado. «Intermedio» significa que lo he usado en proyectos concretos y sigo abriendo la documentación para lo raro. Preferí una lista corta y honesta a una larga que no dijera nada.',
+        body: '«Avanzado» es trabajo real y continuado. «Intermedio» significa que lo he usado en proyectos concretos y sigo abriendo la documentación para lo raro. Preferí una lista corta y honesta a una larga que no dijera nada.',
       },
     },
     // NOTE: `servicesPage` and `dashboardServices` are intentionally kept after
@@ -372,7 +372,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Ponte en Contacto',
       subtitle:
-        'Estoy abierto a nuevas oportunidades como Backend Developer: en remoto desde Almedina (Ciudad Real), y abierto a reubicación. Escríbeme por el formulario, por correo directo o reserva media hora en mi calendario: lo que te resulte más cómodo.',
+        'Estoy abierto a nuevas oportunidades como Backend Developer: en remoto desde Almedina (Ciudad Real), y abierto a reubicación. Escríbeme por el formulario, por correo directo o reserva 20 min en mi calendario: lo que te resulte más cómodo.',
       formTitle: 'Envíame un mensaje',
       calendlyTitle: '¿Prefieres hablar directamente? Reserva una llamada',
       calendlyDescription:
@@ -532,13 +532,13 @@ export const dictionaries = {
           dates: 'Dec 2025 – Oct 2026',
           bullets: [
             'Core product development in PHP/Symfony and Next.js/React.',
-            'Designed and implemented the recurring billing engine for partners: daily contract cycle, prorating of cancellations and failure recovery.',
+            'Designed and implemented the recurring partner billing engine in PHP/Symfony: daily contract cycle, cancellation proration, minimum-fee rules and failure recovery.',
             'Backend services for external clients built with Fastify and PostgreSQL.',
-            'Helped integrate the Lemonway payment gateway (wallets, direct debits, webhooks and KYC) and integrated GoCardless to automate SEPA collections.',
-            'Built event RSVP end to end and, for the rest of the events feature, the frontend: editor and public page, guest list, survey model and en/es/fr internationalization.',
-            'Created two internal libraries: media-url (images via imgproxy) and ledgers (accounting and invoicing with Holded integration).',
+            'Integrated GoCardless to automate SEPA direct debit collections. On the Lemonway payment gateway integration, I handled the webhooks and KYC.',
+            'Built event RSVP end to end and the frontend for the rest of the events module: editor, public page, guest list, survey model and en/es/fr internationalization.',
+            'Created two internal libraries, ledgers (accounting and invoicing with Holded integration) and media-url (images via imgproxy).',
             'In the frontend projects, which had no tests, I established testing practice and took coverage from 0% to over 75%; I also built the e2e suite with Playwright from scratch.',
-            'AI-assisted development workflows with layered verification: automated review by an independent agent, manual review and team code review before merging.',
+            'Started using an AI-assisted workflow on my own (independent reviewer agent, manual review and code review before merging), showed it to the team, and it became how we all worked.',
           ],
         },
         theknot: {
@@ -546,11 +546,11 @@ export const dictionaries = {
           dates: 'Nov 2022 – Nov 2025',
           bullets: [
             'Product serving 1M+ monthly visits across 10+ countries, within a 40+ person engineering organization and a team of 6 to 10.',
-            "In a multi-team project with a very tight deadline, I took charge of the web part: I added to another team's React application a new route with its page, reusable components and custom hooks, following the project's conventions.",
             'Designed and implemented part of the backend integration of a cross-team project (HapiJS, GraphQL and OpenSearch over an index of millions of documents). In an architecture of 8+ services communicating through RabbitMQ queues, I added listeners with their endpoints and schemas, and created GraphQL resolvers in PayloadCMS.',
+            "Planned and carried out the Universal Analytics to GA4 migration meeting Google's hard deadline, in 2 months and with no gap in business reports.",
+            'With the CTO, automated B2B/B2C accounting exports to Sage 50, removing 10+ hours of manual work per month and the data-loading errors.',
             "Developed features behind feature flags and validated them with A/B experiments in the company's in-house experiment manager.",
-            "Planned and carried out the Universal Analytics to GA4 migration against Google's hard deadline, in 2 months and with no loss of business reporting continuity.",
-            'Automated B2B/B2C accounting exports to Sage 50, removing 10+ hours of manual work per month and the data-loading errors.',
+            'In projects with low coverage, I added tests to the parts I worked on (PHPUnit for PHP, Jest for JavaScript) and Playwright e2e tests to an existing e2e repository.',
           ],
         },
         tigloo: {
@@ -558,7 +558,7 @@ export const dictionaries = {
           dates: 'Dec 2021 – Oct 2022',
           bullets: [
             "Proposed and implemented the company's first GitLab CI/CD pipeline, replacing a manual deploy that meant repeating the change by hand across 4 machines from 4 simultaneous terminals.",
-            'Maintenance and evolution of applications for a music rights company in PHP 5.4/5.5 and 7.4 with Symfony and AngularJS.',
+            'Maintained and extended applications for a music rights company in PHP 5.4/5.5 and 7.4 with Symfony and AngularJS.',
             'Designed, developed and put into production, on my own, an endpoint for receiving third-party music consumption data, with short-lived token authentication.',
           ],
         },
@@ -599,8 +599,8 @@ export const dictionaries = {
       },
       accounting: {
         title: 'Caja',
-        home: 'Accounting app for small businesses: NestJS REST API + Next.js dashboard with transactions, budgets, recurring entries and daily reports.',
-        full: 'Accounting app for small businesses with a read-only live demo at demo-accounting.jjpg.dev. NestJS REST API + Next.js dashboard with daily reports, transactions, budgets and recurring entries.',
+        home: 'Accounting app for small businesses: NestJS REST API + Next.js dashboard with transactions, budgets, recurring entries and daily reports. In my own use.',
+        full: 'Accounting app for small businesses with a read-only live demo at demo-accounting.jjpg.dev. NestJS REST API + Next.js dashboard with daily reports, transactions, budgets and recurring entries. In my own use.',
         outcome:
           'Small businesses with no visibility into their day-to-day books → a dashboard with a live demo: transactions, reports, budgets and recurring entries.',
         stack:
@@ -671,9 +671,9 @@ export const dictionaries = {
       coverAlt: 'Cover of',
       status: {
         beta: 'Beta',
-        inDev: 'In development',
+        inUse: 'In real use',
         liveDemo: 'Live demo',
-        production: 'In production',
+        onHold: 'On hold',
       },
     },
     skillsPage: {
@@ -691,11 +691,11 @@ export const dictionaries = {
         'Back-End':
           'This is where I spend most of my time. At work: PHP/Symfony — maintaining and evolving applications, PHP 5.4 included; Node.js with HapiJS, GraphQL and OpenSearch at The Knot Worldwide, where I designed and implemented my part of the backend integration of a cross-team project and created resolvers in PayloadCMS; and Fastify alongside Symfony at Grupie Labs. In my personal projects (Rutana, formerly Nexfit, and Caja), NestJS is my default for a new API.',
         'Front-End':
-          'React with Next.js and TypeScript is where I build almost all of the visible product. At The Knot Worldwide, in a multi-team project with a very tight deadline, I added to another team\'s React application a new route with its page, reusable components and custom hooks, and took part in migrating a team\'s components to its new Next.js design library. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
+          'React with Next.js and TypeScript is where I build almost all of the visible product. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
         'Bases de Datos':
           'PostgreSQL is my default, with Prisma when the project is TypeScript. The least glamorous part — and the one that prevents the most pain — is modelling: in a multi-tenant SaaS like Vereda, deciding where the tenant identifier lives shapes everything that comes after. OpenSearch came in through the backend integration of a cross-team project at The Knot Worldwide.',
         Infraestructura:
-          'Enough to take what I build to production and keep it alive. Docker on every project; Playwright for the tests that actually catch regressions (at Grupie Labs I built the e2e suite from scratch). I have used RabbitMQ in an existing architecture of 8+ services, where I added listeners with their endpoints and schemas. At Tigloo I proposed and built the company\'s first CI/CD pipeline. Kubernetes, AWS and Terraform show up in the context of projects I have worked on: I have seen and touched them, but I do not offer them as a specialty.',
+          'Enough to take what I build to production and keep it alive. Playwright for the tests that actually catch regressions (at Grupie Labs I built the e2e suite from scratch). I have used RabbitMQ in an existing architecture of 8+ services, where I added listeners with their endpoints and schemas. At Tigloo I proposed and built the company\'s first CI/CD pipeline. Kubernetes, AWS and Terraform show up in the context of projects I have worked on: I have seen and touched them, but I do not offer them as a specialty.',
         'IA / LLMs':
           'I use AI inside the development cycle, not as decoration: Claude Code day to day — at Grupie Labs, with automated review by an independent agent and team code review before merging — and the Claude API when a feature genuinely calls for it.',
       } as Record<string, string>,
@@ -707,7 +707,7 @@ export const dictionaries = {
       },
       levelNote: {
         title: 'How to read these levels',
-        body: 'I reserve "Expert" for what I have shipped to production several times and can debug when it breaks at 3am. "Advanced" is real, sustained work. "Intermediate" means I have used it on specific projects and still open the docs for the odd cases. I chose a short honest list over a long one that said nothing.',
+        body: '"Advanced" is real, sustained work. "Intermediate" means I have used it on specific projects and still open the docs for the odd cases. I chose a short honest list over a long one that said nothing.',
       },
     },
     // NOTE: `servicesPage` and `dashboardServices` are intentionally kept after
@@ -794,7 +794,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Get in Touch',
       subtitle:
-        'I am open to new opportunities as a Backend Developer: remote from Almedina (Ciudad Real, Spain), and open to relocation. Reach me through the form, by direct email, or book half an hour in my calendar — whichever suits you.',
+        'I am open to new opportunities as a Backend Developer: remote from Almedina (Ciudad Real, Spain), and open to relocation. Reach me through the form, by direct email, or book 20 min in my calendar — whichever suits you.',
       formTitle: 'Send me a message',
       calendlyTitle: 'Prefer to talk directly? Book a call',
       calendlyDescription:
