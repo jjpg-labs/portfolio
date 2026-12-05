@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { OG_IMAGE, OG_SHARED } from '@/app/site-metadata';
 import ContactClient from './ContactClient';
 import { dictionaries } from '@/app/i18n/dictionaries';
 
@@ -12,9 +13,16 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: 'https://jjpg.dev/contact' },
   openGraph: {
+    ...OG_SHARED,
     title: TITLE,
     description: DESCRIPTION,
     url: 'https://jjpg.dev/contact',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
   },
 };
 

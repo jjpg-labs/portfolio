@@ -121,8 +121,8 @@ export default async function Image() {
               maxWidth: 780,
             }}
           >
-            Casi 5 años en PHP/Symfony, Node.js y React/Next.js: facturación
-            recurrente, cobros SEPA y testing de serie.
+            Casi 5 años de experiencia profesional, sobre todo con PHP/Symfony
+            y, desde 2024, con Node.js/TypeScript.
           </div>
         </div>
 
@@ -140,7 +140,7 @@ export default async function Image() {
           }}
         >
           <div style={{ display: 'flex' }}>
-            PHP/SYMFONY · NODE.JS · REACT/NEXT.JS · POSTGRESQL
+            PHP/SYMFONY · NODE.JS/TYPESCRIPT · POSTGRESQL
           </div>
           <div style={{ display: 'flex', color: INK }}>jjpg.dev</div>
         </div>
