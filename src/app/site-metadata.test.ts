@@ -26,7 +26,9 @@ describe('site metadata', () => {
     expect(layoutMetadata.description).toBe(SITE_DESCRIPTION);
     expect(layoutMetadata.openGraph?.description).toBe(SITE_DESCRIPTION);
     expect(layoutMetadata.twitter?.description).toBe(SITE_DESCRIPTION);
-    expect(read('layout.tsx')).toMatch(/description: SITE_DESCRIPTION,\n\s+email/);
+    expect(read('layout.tsx')).toMatch(
+      /description: SITE_DESCRIPTION,\n\s+email/
+    );
   });
 
   it('AC3: manifest description', () => {
