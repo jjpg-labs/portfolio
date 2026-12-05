@@ -175,8 +175,8 @@ export const dictionaries = {
       },
       accounting: {
         title: 'Caja',
-        home: 'App de contabilidad para pequeños negocios: REST API en NestJS + dashboard Next.js con transacciones, presupuestos, movimientos recurrentes e informes diarios.',
-        full: 'App de contabilidad para pequeños negocios con demo en vivo (solo lectura) en demo-accounting.jjpg.dev. REST API en NestJS + dashboard Next.js con transacciones, informes diarios, presupuestos y movimientos recurrentes.',
+        home: 'App de contabilidad para pequeños negocios: REST API en NestJS + dashboard Next.js con transacciones, presupuestos, movimientos recurrentes e informes diarios. En uso propio.',
+        full: 'App de contabilidad para pequeños negocios con demo en vivo (solo lectura) en demo-accounting.jjpg.dev. REST API en NestJS + dashboard Next.js con transacciones, informes diarios, presupuestos y movimientos recurrentes. En uso propio.',
         outcome:
           'Pequeños negocios sin visibilidad de su día a día contable → dashboard con demo en vivo: transacciones, informes, presupuestos y recurrentes.',
         stack:
@@ -247,9 +247,9 @@ export const dictionaries = {
       coverAlt: 'Portada del proyecto',
       status: {
         beta: 'Beta',
-        inDev: 'En desarrollo',
+        inUse: 'En uso real',
         liveDemo: 'Demo en vivo',
-        production: 'En producción',
+        onHold: 'En pausa',
       },
     },
     skillsPage: {
@@ -599,8 +599,8 @@ export const dictionaries = {
       },
       accounting: {
         title: 'Caja',
-        home: 'Accounting app for small businesses: NestJS REST API + Next.js dashboard with transactions, budgets, recurring entries and daily reports.',
-        full: 'Accounting app for small businesses with a read-only live demo at demo-accounting.jjpg.dev. NestJS REST API + Next.js dashboard with daily reports, transactions, budgets and recurring entries.',
+        home: 'Accounting app for small businesses: NestJS REST API + Next.js dashboard with transactions, budgets, recurring entries and daily reports. In my own use.',
+        full: 'Accounting app for small businesses with a read-only live demo at demo-accounting.jjpg.dev. NestJS REST API + Next.js dashboard with daily reports, transactions, budgets and recurring entries. In my own use.',
         outcome:
           'Small businesses with no visibility into their day-to-day books → a dashboard with a live demo: transactions, reports, budgets and recurring entries.',
         stack:
@@ -671,9 +671,9 @@ export const dictionaries = {
       coverAlt: 'Cover of',
       status: {
         beta: 'Beta',
-        inDev: 'In development',
+        inUse: 'In real use',
         liveDemo: 'Live demo',
-        production: 'In production',
+        onHold: 'On hold',
       },
     },
     skillsPage: {

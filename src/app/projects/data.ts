@@ -2,17 +2,17 @@
 // Human copy (description / outcome) lives in the i18n dictionary, keyed by `id`.
 // Home shows the subset listed in FEATURED_IDS (in that order); /projects shows all.
 
-export type ProjectStatus = 'production' | 'beta' | 'live-demo' | 'in-dev';
+export type ProjectStatus = 'beta' | 'live-demo' | 'in-use' | 'on-hold';
 
 // Maps a status to its i18n key under projectsPage.status.
 export const STATUS_LABEL_KEY: Record<
   ProjectStatus,
-  'beta' | 'inDev' | 'liveDemo' | 'production'
+  'beta' | 'inUse' | 'liveDemo' | 'onHold'
 > = {
-  production: 'production',
   beta: 'beta',
   'live-demo': 'liveDemo',
-  'in-dev': 'inDev',
+  'in-use': 'inUse',
+  'on-hold': 'onHold',
 };
 
 export interface ProjectScreenshot {
@@ -114,7 +114,7 @@ export const PROJECTS: ProjectMeta[] = [
     liveNofollow: true,
     linkRepo: 'https://github.com/jjpg-labs/vereda',
     repoPrivate: true,
-    status: 'in-dev',
+    status: 'on-hold',
     screenshots: [
       {
         src: '/img/shots/vereda-1.webp',
@@ -143,7 +143,7 @@ export const PROJECTS: ProjectMeta[] = [
     linkLive: 'https://nexfit.jjpg.dev/',
     linkRepo: 'https://github.com/jjpg-labs/nexfit-web',
     repoPrivate: true,
-    status: 'production',
+    status: 'in-use',
     screenshots: [
       {
         src: '/img/shots/nexfit-1.webp',
