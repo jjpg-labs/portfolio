@@ -108,13 +108,13 @@ export const dictionaries = {
           dates: 'Dic 2025 – Oct 2026',
           bullets: [
             'Desarrollo del producto core en PHP/Symfony y Next.js/React.',
-            'Diseñé e implementé el motor de facturación recurrente de partners: ciclo diario de contratos, prorrateo de cancelaciones y recuperación ante fallos.',
+            'Diseñé e implementé en PHP/Symfony el motor de facturación recurrente de partners: ciclo diario de contratos, prorrateo de cancelaciones, reglas de mínimos y recuperación ante fallos.',
             'Desarrollo de servicios backend para clientes externos con Fastify y PostgreSQL.',
-            'Ayudé en la integración de la pasarela de pagos Lemonway (wallets, domiciliaciones, webhooks y KYC) e integré GoCardless para automatizar los cobros SEPA.',
-            'Desarrollé de extremo a extremo el RSVP de eventos y, del resto de la funcionalidad de eventos, el frontend: editor y página pública, lista de invitados, modelo de encuesta e internacionalización en/es/fr.',
-            'Creé dos librerías internas: media-url (imágenes con imgproxy) y ledgers (contabilidad y facturación con integración de Holded).',
+            'Integré GoCardless para automatizar los cobros SEPA. En la integración de la pasarela de pagos Lemonway me encargué de los webhooks y el KYC.',
+            'Desarrollé de extremo a extremo el RSVP de eventos y el frontend del resto del módulo: editor, página pública, lista de invitados, modelo de encuesta e internacionalización en/es/fr.',
+            'Creé dos librerías internas, ledgers (contabilidad y facturación con integración de Holded) y media-url (imágenes con imgproxy).',
             'En los proyectos de frontend, que no tenían tests, implanté la práctica de testing y llevé la cobertura de 0 % a más del 75 %; además, monté desde cero la suite e2e con Playwright.',
-            'Implementación de flujos de desarrollo asistidos por IA con verificación en varias capas: revisión automatizada por un agente independiente, revisión manual y code review del equipo antes de integrar.',
+            'Empecé a usar por mi cuenta un flujo de desarrollo con IA (agente revisor independiente, revisión manual y code review antes de integrar), se lo enseñé al equipo y acabamos usándolo todos.',
           ],
         },
         theknot: {
@@ -122,11 +122,11 @@ export const dictionaries = {
           dates: 'Nov 2022 – Nov 2025',
           bullets: [
             'Producto con más de 1M de visitas/mes en más de 10 países, en una organización de +40 personas en tecnología y un equipo de 6 a 10.',
-            'En un proyecto de varios equipos con un plazo muy ajustado, me encargué de la parte web: añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, siguiendo las convenciones del proyecto.',
             'Diseñé e implementé parte de la integración backend de un proyecto transversal (HapiJS, GraphQL y OpenSearch sobre un índice de millones de documentos). En una arquitectura de más de 8 servicios comunicados por colas de RabbitMQ, añadí listeners con sus endpoints y esquemas, y creé resolvers GraphQL en PayloadCMS.',
+            'Planifiqué y ejecuté la migración de Universal Analytics a GA4 cumpliendo el plazo límite impuesto por Google, en 2 meses y sin cortes en los informes de negocio.',
+            'Con el CTO, automaticé la exportación contable B2B/B2C hacia Sage 50, eliminando más de 10 horas mensuales de trabajo manual y los errores de carga.',
             'Desarrollé funcionalidades detrás de feature flags y las validé con experimentos A/B en el gestor interno de la empresa.',
-            'Planifiqué y ejecuté la migración de Universal Analytics a GA4 cumpliendo el plazo límite impuesto por Google, en 2 meses y sin pérdida de continuidad en el reporting de negocio.',
-            'Automaticé la exportación contable B2B/B2C hacia Sage 50, eliminando más de 10 horas mensuales de trabajo manual y los errores de carga.',
+            'En proyectos con poca cobertura, añadí tests en la parte que tocaba (PHPUnit en PHP, Jest en JavaScript) y tests e2e con Playwright en un repositorio de e2e ya montado.',
           ],
         },
         tigloo: {
@@ -134,7 +134,7 @@ export const dictionaries = {
           dates: 'Dic 2021 – Oct 2022',
           bullets: [
             'Propuse e implementé el primer pipeline de CI/CD en GitLab de la empresa, sustituyendo un despliegue manual que exigía repetir el cambio a mano en 4 máquinas desde 4 terminales simultáneas.',
-            'Mantenimiento y evolución de aplicaciones de una empresa de derechos musicales en PHP 5.4/5.5 y 7.4 con Symfony y AngularJS.',
+            'Mantuve y amplié aplicaciones de una empresa de derechos musicales en PHP 5.4/5.5 y 7.4 con Symfony y AngularJS.',
             'Diseñé, desarrollé y puse en producción, en solitario, un endpoint de recepción de datos de consumo musical de terceros, con autenticación por token de corta expiración.',
           ],
         },
@@ -372,7 +372,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Ponte en Contacto',
       subtitle:
-        'Estoy abierto a nuevas oportunidades como Backend Developer: en remoto desde Almedina (Ciudad Real), y abierto a reubicación. Escríbeme por el formulario, por correo directo o reserva media hora en mi calendario: lo que te resulte más cómodo.',
+        'Estoy abierto a nuevas oportunidades como Backend Developer: en remoto desde Almedina (Ciudad Real), y abierto a reubicación. Escríbeme por el formulario, por correo directo o reserva 20 min en mi calendario: lo que te resulte más cómodo.',
       formTitle: 'Envíame un mensaje',
       calendlyTitle: '¿Prefieres hablar directamente? Reserva una llamada',
       calendlyDescription:
@@ -532,13 +532,13 @@ export const dictionaries = {
           dates: 'Dec 2025 – Oct 2026',
           bullets: [
             'Core product development in PHP/Symfony and Next.js/React.',
-            'Designed and implemented the recurring billing engine for partners: daily contract cycle, prorating of cancellations and failure recovery.',
+            'Designed and implemented the recurring partner billing engine in PHP/Symfony: daily contract cycle, cancellation proration, minimum-fee rules and failure recovery.',
             'Backend services for external clients built with Fastify and PostgreSQL.',
-            'Helped integrate the Lemonway payment gateway (wallets, direct debits, webhooks and KYC) and integrated GoCardless to automate SEPA collections.',
-            'Built event RSVP end to end and, for the rest of the events feature, the frontend: editor and public page, guest list, survey model and en/es/fr internationalization.',
-            'Created two internal libraries: media-url (images via imgproxy) and ledgers (accounting and invoicing with Holded integration).',
+            'Integrated GoCardless to automate SEPA direct debit collections. On the Lemonway payment gateway integration, I handled the webhooks and KYC.',
+            'Built event RSVP end to end and the frontend for the rest of the events module: editor, public page, guest list, survey model and en/es/fr internationalization.',
+            'Created two internal libraries, ledgers (accounting and invoicing with Holded integration) and media-url (images via imgproxy).',
             'In the frontend projects, which had no tests, I established testing practice and took coverage from 0% to over 75%; I also built the e2e suite with Playwright from scratch.',
-            'AI-assisted development workflows with layered verification: automated review by an independent agent, manual review and team code review before merging.',
+            'Started using an AI-assisted workflow on my own (independent reviewer agent, manual review and code review before merging), showed it to the team, and it became how we all worked.',
           ],
         },
         theknot: {
@@ -546,11 +546,11 @@ export const dictionaries = {
           dates: 'Nov 2022 – Nov 2025',
           bullets: [
             'Product serving 1M+ monthly visits across 10+ countries, within a 40+ person engineering organization and a team of 6 to 10.',
-            "In a multi-team project with a very tight deadline, I took charge of the web part: I added to another team's React application a new route with its page, reusable components and custom hooks, following the project's conventions.",
             'Designed and implemented part of the backend integration of a cross-team project (HapiJS, GraphQL and OpenSearch over an index of millions of documents). In an architecture of 8+ services communicating through RabbitMQ queues, I added listeners with their endpoints and schemas, and created GraphQL resolvers in PayloadCMS.',
+            "Planned and carried out the Universal Analytics to GA4 migration meeting Google's hard deadline, in 2 months and with no gap in business reports.",
+            'With the CTO, automated B2B/B2C accounting exports to Sage 50, removing 10+ hours of manual work per month and the data-loading errors.',
             "Developed features behind feature flags and validated them with A/B experiments in the company's in-house experiment manager.",
-            "Planned and carried out the Universal Analytics to GA4 migration against Google's hard deadline, in 2 months and with no loss of business reporting continuity.",
-            'Automated B2B/B2C accounting exports to Sage 50, removing 10+ hours of manual work per month and the data-loading errors.',
+            'In projects with low coverage, I added tests to the parts I worked on (PHPUnit for PHP, Jest for JavaScript) and Playwright e2e tests to an existing e2e repository.',
           ],
         },
         tigloo: {
@@ -558,7 +558,7 @@ export const dictionaries = {
           dates: 'Dec 2021 – Oct 2022',
           bullets: [
             "Proposed and implemented the company's first GitLab CI/CD pipeline, replacing a manual deploy that meant repeating the change by hand across 4 machines from 4 simultaneous terminals.",
-            'Maintenance and evolution of applications for a music rights company in PHP 5.4/5.5 and 7.4 with Symfony and AngularJS.',
+            'Maintained and extended applications for a music rights company in PHP 5.4/5.5 and 7.4 with Symfony and AngularJS.',
             'Designed, developed and put into production, on my own, an endpoint for receiving third-party music consumption data, with short-lived token authentication.',
           ],
         },
@@ -794,7 +794,7 @@ export const dictionaries = {
     contactPage: {
       title: 'Get in Touch',
       subtitle:
-        'I am open to new opportunities as a Backend Developer: remote from Almedina (Ciudad Real, Spain), and open to relocation. Reach me through the form, by direct email, or book half an hour in my calendar — whichever suits you.',
+        'I am open to new opportunities as a Backend Developer: remote from Almedina (Ciudad Real, Spain), and open to relocation. Reach me through the form, by direct email, or book 20 min in my calendar — whichever suits you.',
       formTitle: 'Send me a message',
       calendlyTitle: 'Prefer to talk directly? Book a call',
       calendlyDescription:
