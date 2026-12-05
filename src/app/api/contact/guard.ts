@@ -169,10 +169,10 @@ const lastSweep = new WeakMap<Map<string, number[]>, number>();
  * Callers pass the IPv6 /64 key from `rateLimitKey` (client-ip.ts), not the
  * raw address, so rotating addresses inside a /64 doesn't dodge the limit.
  *
- * The store is pruned on the call itself, with no timer: a key left without
- * hits in the window is deleted instead of kept as `[]`, and the whole store is
- * swept at most once per window, dropping every key whose last hit is outside
- * it. So the Map only holds keys seen in the last two windows.
+ * The store is pruned on the call itself, with no timer: the calling key is
+ * rewritten with only its hits inside the window (never `[]`), and the whole
+ * store is swept at most once per window, dropping every key whose last hit is
+ * outside it. So the Map only holds keys seen in the last two windows.
  *
  * IMPORTANT: this is intentionally WEAK. The site runs on Coolify as a
  * long-lived Node process (`output: 'standalone'`), so the Map lives until the
