@@ -253,4 +253,45 @@ describe('bestEffortRateLimit', () => {
       }),
     ).toBe(true);
   });
+  it('drops expired keys from the store once the window has passed', () => {
+    const store = new Map<string, number[]>();
+    const base = { limit: 5, windowMs: 60_000, store };
+
+    bestEffortRateLimit('1.1.1.1', { ...base, now: 1_000 });
+    bestEffortRateLimit('2.2.2.2', { ...base, now: 1_000 });
+    expect(store.size).toBe(2);
+
+    bestEffortRateLimit('3.3.3.3', { ...base, now: 61_000 });
+    expect([...store.keys()]).toEqual(['3.3.3.3']);
+  });
+
+  it('never stores an empty hit list', () => {
+    const store = new Map<string, number[]>();
+    bestEffortRateLimit('1.1.1.1', {
+      limit: 5,
+      windowMs: 60_000,
+      now: 1_000,
+      store,
+    });
+    for (const times of store.values()) expect(times.length).toBeGreaterThan(0);
+  });
+
+  it('sweeps the whole store at most once per window', () => {
+    const store = new Map<string, number[]>();
+    const base = { limit: 5, windowMs: 60_000, store };
+
+    bestEffortRateLimit('1.1.1.1', { ...base, now: 1_000 });
+    bestEffortRateLimit('2.2.2.2', { ...base, now: 30_000 });
+    bestEffortRateLimit('3.3.3.3', { ...base, now: 61_000 }); // sweep: drops 1.1.1.1
+    expect(store.has('1.1.1.1')).toBe(false);
+    expect(store.has('2.2.2.2')).toBe(true);
+
+    // 2.2.2.2 has expired (30_000 <= 90_001 - 60_000) but the last sweep was
+    // 29 s ago, so it stays until a full window has passed since 61_000.
+    bestEffortRateLimit('4.4.4.4', { ...base, now: 90_001 });
+    expect(store.has('2.2.2.2')).toBe(true);
+
+    bestEffortRateLimit('4.4.4.4', { ...base, now: 121_000 });
+    expect(store.has('2.2.2.2')).toBe(false);
+  });
 });
