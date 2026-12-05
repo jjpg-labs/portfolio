@@ -57,3 +57,15 @@ describe('featured projects', () => {
     );
   });
 });
+
+describe('accounting own use', () => {
+  it('ends home and full with the own-use sentence and stays a live demo', () => {
+    const tails = { es: 'En uso propio.', en: 'In my own use.' } as const;
+    (['es', 'en'] as const).forEach((l) => {
+      const c = (dictionaries[l].projectCopy as Copy).accounting;
+      expect(c.home.endsWith(tails[l])).toBe(true);
+      expect(c.full.endsWith(tails[l])).toBe(true);
+    });
+    expect(PROJECTS.find((p) => p.id === 'accounting')!.status).toBe('live-demo');
+  });
+});

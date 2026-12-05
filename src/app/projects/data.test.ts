@@ -1,4 +1,4 @@
-import { PROJECTS } from './data';
+import { PROJECTS, STATUS_LABEL_KEY } from './data';
 import { dictionaries } from '@/app/i18n/dictionaries';
 import manifest from '@/app/manifest';
 
@@ -16,8 +16,28 @@ describe('project data', () => {
     });
   });
 
-  it('marks nexfit as production', () => {
-    expect(byId('nexfit').status).toBe('production');
+  it('marks nexfit as in real use', () => {
+    const n = byId('nexfit');
+    expect(n.status).toBe('in-use');
+    const key = STATUS_LABEL_KEY[n.status];
+    expect(dictionaries.es.projectsPage.status[key]).toBe('En uso real');
+    expect(dictionaries.en.projectsPage.status[key]).toBe('In real use');
+  });
+
+  it('marks vereda as on hold', () => {
+    const key = STATUS_LABEL_KEY[byId('vereda').status];
+    expect(dictionaries.es.projectsPage.status[key]).toBe('En pausa');
+    expect(dictionaries.en.projectsPage.status[key]).toBe('On hold');
+  });
+
+  it('no project resolves to the old production / in-development labels', () => {
+    PROJECTS.forEach((p) => {
+      (['es', 'en'] as const).forEach((l) => {
+        const text = dictionaries[l].projectsPage.status[STATUS_LABEL_KEY[p.status]];
+        expect(text.trim()).toBeTruthy();
+        expect(text).not.toMatch(/en producción|in production|en desarrollo|in development/i);
+      });
+    });
   });
 
   it('keeps vereda unchanged', () => {
@@ -25,7 +45,7 @@ describe('project data', () => {
     expect(v.linkLive).toBe('https://vereda.jjpg.dev/events/medina-roja');
     expect(v.liveNofollow).toBe(true);
     expect(v.repoPrivate).toBe(true);
-    expect(v.status).toBe('in-dev');
+    expect(v.status).toBe('on-hold');
   });
 });
 
