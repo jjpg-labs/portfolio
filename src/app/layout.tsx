@@ -9,10 +9,8 @@ import { fontSans, fontMono, fontSerif } from './fonts';
 import './globals.css';
 import { ChildrenProps } from './types';
 import { ViewportProvider } from './context/ViewportContext';
+import { SITE_TITLE, SITE_DESCRIPTION, OG_SHARED } from './site-metadata';
 
-const SITE_TITLE = 'José Juan Pérez — Backend Developer · PHP, Node, React';
-const SITE_DESCRIPTION =
-  'Backend Developer con casi 5 años en PHP/Symfony, Node.js y React/Next.js. Facturación recurrente, cobros SEPA y testing de serie. Remoto desde España, abierto a reubicación.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://jjpg.dev'),
@@ -45,12 +43,12 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    type: 'website',
+    type: OG_SHARED.type,
     url: 'https://jjpg.dev',
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    siteName: 'José Juan Pérez — jjpg.dev',
-    locale: 'es_ES',
+    siteName: OG_SHARED.siteName,
+    locale: OG_SHARED.locale,
     alternateLocale: 'en_US',
     // og:image / twitter:image are emitted automatically from opengraph-image.tsx
   },

@@ -28,6 +28,7 @@ const all: Leaf[] = [];
   'layout.tsx',
   'manifest.ts',
   'opengraph-image.tsx',
+  'site-metadata.ts',
   'contact/page.tsx',
   'projects/data.ts',
   '../../public/img/p1.svg',
