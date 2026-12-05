@@ -1,6 +1,7 @@
 // Shared site metadata. Copy comes from the CV (~/Documentos/CV/content.mjs).
 // Next replaces `openGraph` wholesale per route (shallow merge), so subpages
-// spread OG_SHARED to keep siteName/type/locale/images from the layout.
+// spread OG_SHARED to keep the layout's siteName/type/locale. It also sets
+// `images` explicitly: the layout has none, its image comes from opengraph-image.tsx.
 export const SITE_TITLE =
   'José Juan Pérez — Backend Developer · PHP/Symfony · Node.js/TypeScript · PostgreSQL';
 export const SITE_DESCRIPTION =
