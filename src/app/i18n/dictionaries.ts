@@ -269,11 +269,11 @@ export const dictionaries = {
         'Back-End':
           'Es donde más tiempo paso. En empresa: PHP/Symfony —mantener y evolucionar aplicaciones, incluido código en PHP 5.4—; Node.js con HapiJS, GraphQL y OpenSearch en The Knot Worldwide, donde diseñé e implementé mi parte de la integración backend de un proyecto transversal y creé resolvers en PayloadCMS; y Fastify junto a Symfony en Grupie Labs. En mis proyectos propios (Rutana, antes Nexfit, y Caja), NestJS es mi opción por defecto para una API nueva.',
         'Front-End':
-          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. En The Knot Worldwide, en un proyecto de varios equipos con un plazo muy ajustado, añadí a una aplicación React de otro equipo una ruta nueva con su página, componentes reutilizables y custom hooks, y participé en la migración de los componentes de un equipo a su nueva librería de diseño en Next.js. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
+          'React con Next.js y TypeScript es donde construyo casi todo el producto visible. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.',
         'Bases de Datos':
           'PostgreSQL es mi base por defecto, con Prisma cuando el proyecto es TypeScript. La parte menos vistosa —y la que más problemas evita— es el modelado: en un SaaS multi-tenant como Vereda, decidir dónde vive el identificador de tenant condiciona todo lo que viene después. OpenSearch entró por la integración backend de un proyecto transversal en The Knot Worldwide.',
         Infraestructura:
-          'Lo suficiente para llevar a producción lo que construyo y mantenerlo vivo. Docker en todos los proyectos; Playwright para las pruebas que de verdad detectan regresiones (en Grupie Labs monté desde cero la suite e2e). RabbitMQ lo he usado en una arquitectura de más de 8 servicios ya montada, donde añadí listeners con sus endpoints y esquemas. En Tigloo propuse e implementé el primer pipeline de CI/CD de la empresa. Kubernetes, AWS y Terraform aparecen en el contexto de proyectos en los que he trabajado: los he visto y tocado, pero no los ofrezco como especialidad.',
+          'Lo suficiente para llevar a producción lo que construyo y mantenerlo vivo. Playwright para las pruebas que de verdad detectan regresiones (en Grupie Labs monté desde cero la suite e2e). RabbitMQ lo he usado en una arquitectura de más de 8 servicios ya montada, donde añadí listeners con sus endpoints y esquemas. En Tigloo propuse e implementé el primer pipeline de CI/CD de la empresa. Kubernetes, AWS y Terraform aparecen en el contexto de proyectos en los que he trabajado: los he visto y tocado, pero no los ofrezco como especialidad.',
         'IA / LLMs':
           'Uso IA dentro del ciclo de desarrollo, no como adorno: Claude Code en el día a día —en Grupie Labs, con revisión automatizada por un agente independiente y code review del equipo antes de integrar— y la Claude API cuando la funcionalidad la necesita de verdad.',
       } as Record<string, string>,
@@ -285,7 +285,7 @@ export const dictionaries = {
       },
       levelNote: {
         title: 'Cómo leer estos niveles',
-        body: 'Reservo «Experto» para lo que he llevado a producción varias veces y sé depurar cuando falla de madrugada. «Avanzado» es trabajo real y continuado. «Intermedio» significa que lo he usado en proyectos concretos y sigo abriendo la documentación para lo raro. Preferí una lista corta y honesta a una larga que no dijera nada.',
+        body: '«Avanzado» es trabajo real y continuado. «Intermedio» significa que lo he usado en proyectos concretos y sigo abriendo la documentación para lo raro. Preferí una lista corta y honesta a una larga que no dijera nada.',
       },
     },
     // NOTE: `servicesPage` and `dashboardServices` are intentionally kept after
@@ -691,11 +691,11 @@ export const dictionaries = {
         'Back-End':
           'This is where I spend most of my time. At work: PHP/Symfony — maintaining and evolving applications, PHP 5.4 included; Node.js with HapiJS, GraphQL and OpenSearch at The Knot Worldwide, where I designed and implemented my part of the backend integration of a cross-team project and created resolvers in PayloadCMS; and Fastify alongside Symfony at Grupie Labs. In my personal projects (Rutana, formerly Nexfit, and Caja), NestJS is my default for a new API.',
         'Front-End':
-          'React with Next.js and TypeScript is where I build almost all of the visible product. At The Knot Worldwide, in a multi-team project with a very tight deadline, I added to another team\'s React application a new route with its page, reusable components and custom hooks, and took part in migrating a team\'s components to its new Next.js design library. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
+          'React with Next.js and TypeScript is where I build almost all of the visible product. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.',
         'Bases de Datos':
           'PostgreSQL is my default, with Prisma when the project is TypeScript. The least glamorous part — and the one that prevents the most pain — is modelling: in a multi-tenant SaaS like Vereda, deciding where the tenant identifier lives shapes everything that comes after. OpenSearch came in through the backend integration of a cross-team project at The Knot Worldwide.',
         Infraestructura:
-          'Enough to take what I build to production and keep it alive. Docker on every project; Playwright for the tests that actually catch regressions (at Grupie Labs I built the e2e suite from scratch). I have used RabbitMQ in an existing architecture of 8+ services, where I added listeners with their endpoints and schemas. At Tigloo I proposed and built the company\'s first CI/CD pipeline. Kubernetes, AWS and Terraform show up in the context of projects I have worked on: I have seen and touched them, but I do not offer them as a specialty.',
+          'Enough to take what I build to production and keep it alive. Playwright for the tests that actually catch regressions (at Grupie Labs I built the e2e suite from scratch). I have used RabbitMQ in an existing architecture of 8+ services, where I added listeners with their endpoints and schemas. At Tigloo I proposed and built the company\'s first CI/CD pipeline. Kubernetes, AWS and Terraform show up in the context of projects I have worked on: I have seen and touched them, but I do not offer them as a specialty.',
         'IA / LLMs':
           'I use AI inside the development cycle, not as decoration: Claude Code day to day — at Grupie Labs, with automated review by an independent agent and team code review before merging — and the Claude API when a feature genuinely calls for it.',
       } as Record<string, string>,
@@ -707,7 +707,7 @@ export const dictionaries = {
       },
       levelNote: {
         title: 'How to read these levels',
-        body: 'I reserve "Expert" for what I have shipped to production several times and can debug when it breaks at 3am. "Advanced" is real, sustained work. "Intermediate" means I have used it on specific projects and still open the docs for the odd cases. I chose a short honest list over a long one that said nothing.',
+        body: '"Advanced" is real, sustained work. "Intermediate" means I have used it on specific projects and still open the docs for the odd cases. I chose a short honest list over a long one that said nothing.',
       },
     },
     // NOTE: `servicesPage` and `dashboardServices` are intentionally kept after

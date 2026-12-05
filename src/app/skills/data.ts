@@ -19,7 +19,9 @@ export interface Skill {
   category: SkillCategory;
 }
 
-// "Experto" (level 5) is reserved for TypeScript and PostgreSQL. Levels were
+// No skill sits at level 5 ("Experto"): TypeScript and PostgreSQL are Avanzado
+// by the years the CV gives them (3 and 2). Docker and React Admin are gone
+// after the 2026-12-04 CV review. Levels were
 // recalibrated on 2026-10-04 against the CV review (revision-hitos-2026-10):
 // React/Next.js is Avanzado (at TKWW it was a new route in another team's app,
 // K9); HapiJS, GraphQL, OpenSearch and RabbitMQ are Intermedio (part of a
@@ -41,19 +43,17 @@ export const SKILLS: Skill[] = [
   { name: 'NestJS', level: 4, category: 'Back-End' },
   { name: 'HapiJS', level: 3, category: 'Back-End' },
   { name: 'GraphQL', level: 3, category: 'Back-End' },
-  { name: 'TypeScript', level: 5, category: 'Front-End' },
+  { name: 'TypeScript', level: 4, category: 'Front-End' },
   { name: 'React / Next.js', level: 4, category: 'Front-End' },
-  { name: 'React Admin', level: 4, category: 'Front-End' },
   { name: 'Tailwind CSS', level: 4, category: 'Front-End' },
   { name: 'Zustand', level: 4, category: 'Front-End' },
   { name: 'Zod', level: 4, category: 'Front-End' },
   { name: 'React Native / NativeWind', level: 3, category: 'Front-End' },
-  { name: 'PostgreSQL', level: 5, category: 'Bases de Datos' },
+  { name: 'PostgreSQL', level: 4, category: 'Bases de Datos' },
   { name: 'MySQL', level: 4, category: 'Bases de Datos' },
   { name: 'Prisma', level: 4, category: 'Bases de Datos' },
   { name: 'OpenSearch', level: 3, category: 'Bases de Datos' },
   { name: 'Redis', level: 2, category: 'Bases de Datos' },
-  { name: 'Docker', level: 4, category: 'Infraestructura' },
   { name: 'Playwright', level: 4, category: 'Infraestructura' },
   { name: 'JWT / Auth', level: 4, category: 'Infraestructura' },
   { name: 'RabbitMQ', level: 3, category: 'Infraestructura' },
@@ -128,7 +128,6 @@ export const SKILL_PREVIEW_GROUPS: SkillPreviewGroup[] = [
     skills: [
       canonical('React / Next.js'),
       canonical('TypeScript'),
-      canonical('React Admin'),
       canonical('Tailwind CSS'),
       short('React Native / NativeWind', 'React Native'),
     ],
@@ -139,7 +138,6 @@ export const SKILL_PREVIEW_GROUPS: SkillPreviewGroup[] = [
       canonical('PostgreSQL'),
       canonical('MySQL'),
       canonical('OpenSearch'),
-      canonical('Docker'),
       canonical('Playwright'),
     ],
   },

@@ -185,4 +185,31 @@ describe('CV alignment', () => {
     expect(dictionaries.es.contactPage.subtitle).toContain('20 min');
     expect(dictionaries.en.contactPage.subtitle).toContain('20 min');
   });
+
+  it('never says Docker or React Admin', () => {
+    expect(find(/Docker|React Admin/)).toEqual([]);
+  });
+
+  it('keeps the skills copy to what the CV says, only deleting', () => {
+    const es = dictionaries.es.skillsPage;
+    const en = dictionaries.en.skillsPage;
+    expect(es.categoryIntros['Front-End']).toBe(
+      'React con Next.js y TypeScript es donde construyo casi todo el producto visible. Fuera de la web, la app móvil de Rutana (antes Nexfit) está en Expo con React Native y funciona offline-first: el mismo modelo mental, otra caja de herramientas.'
+    );
+    expect(en.categoryIntros['Front-End']).toBe(
+      'React with Next.js and TypeScript is where I build almost all of the visible product. Off the web, the Rutana (formerly Nexfit) mobile app runs on Expo with React Native and works offline-first: same mental model, different toolbox.'
+    );
+    expect(es.categoryIntros['Infraestructura']).toBe(
+      'Lo suficiente para llevar a producción lo que construyo y mantenerlo vivo. Playwright para las pruebas que de verdad detectan regresiones (en Grupie Labs monté desde cero la suite e2e). RabbitMQ lo he usado en una arquitectura de más de 8 servicios ya montada, donde añadí listeners con sus endpoints y esquemas. En Tigloo propuse e implementé el primer pipeline de CI/CD de la empresa. Kubernetes, AWS y Terraform aparecen en el contexto de proyectos en los que he trabajado: los he visto y tocado, pero no los ofrezco como especialidad.'
+    );
+    expect(en.categoryIntros['Infraestructura']).toBe(
+      "Enough to take what I build to production and keep it alive. Playwright for the tests that actually catch regressions (at Grupie Labs I built the e2e suite from scratch). I have used RabbitMQ in an existing architecture of 8+ services, where I added listeners with their endpoints and schemas. At Tigloo I proposed and built the company's first CI/CD pipeline. Kubernetes, AWS and Terraform show up in the context of projects I have worked on: I have seen and touched them, but I do not offer them as a specialty."
+    );
+    expect(es.levelNote.body).toBe(
+      '«Avanzado» es trabajo real y continuado. «Intermedio» significa que lo he usado en proyectos concretos y sigo abriendo la documentación para lo raro. Preferí una lista corta y honesta a una larga que no dijera nada.'
+    );
+    expect(en.levelNote.body).toBe(
+      '"Advanced" is real, sustained work. "Intermediate" means I have used it on specific projects and still open the docs for the odd cases. I chose a short honest list over a long one that said nothing.'
+    );
+  });
 });

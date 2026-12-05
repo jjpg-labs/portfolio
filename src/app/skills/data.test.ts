@@ -1,8 +1,4 @@
-import {
-  SKILLS,
-  SKILL_CATEGORY_ORDER,
-  SKILL_PREVIEW_GROUPS,
-} from './data';
+import { SKILLS, SKILL_CATEGORY_ORDER, SKILL_PREVIEW_GROUPS } from './data';
 
 describe('skills data — single source of truth', () => {
   it('places every skill under a known category', () => {
@@ -32,7 +28,6 @@ describe('skills data — single source of truth', () => {
     expect(byId['front-end']).toEqual([
       'React / Next.js',
       'TypeScript',
-      'React Admin',
       'Tailwind CSS',
       'React Native',
     ]);
@@ -40,7 +35,6 @@ describe('skills data — single source of truth', () => {
       'PostgreSQL',
       'MySQL',
       'OpenSearch',
-      'Docker',
       'Playwright',
     ]);
     expect(byId['messaging-apis']).toEqual(['GraphQL', 'REST', 'RabbitMQ']);
@@ -59,5 +53,15 @@ describe('skills data — single source of truth', () => {
       'Datadog',
       'Kibana / ELK',
     ]);
+  });
+
+  it('drops Docker and React Admin and tops out at Avanzado', () => {
+    const names = SKILLS.map((s) => s.name);
+    expect(names).not.toContain('Docker');
+    expect(names).not.toContain('React Admin');
+    const level = (n: string) => SKILLS.find((s) => s.name === n)?.level;
+    expect(level('TypeScript')).toBe(4);
+    expect(level('PostgreSQL')).toBe(4);
+    expect(SKILLS.every((s) => s.level <= 4)).toBe(true);
   });
 });
