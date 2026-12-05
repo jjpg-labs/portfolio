@@ -228,6 +228,23 @@ describe('POST /api/contact — rate-limit key behind Cloudflare', () => {
     expect(other.status).toBe(200);
   });
 
+  it('groups IPv6 clients of the same /64 into one bucket', async () => {
+    const send = (client: string) =>
+      POST(
+        makeRequest(validBody, {
+          ip: CF_PEER,
+          headers: { 'cf-connecting-ip': client },
+        }),
+      );
+
+    let last: Response | undefined;
+    for (let i = 1; i <= 6; i++) last = await send(`2001:db8:61:1::${i}`);
+    expect(last?.status).toBe(429);
+
+    const other = await send('2001:db8:61:2::1');
+    expect(other.status).toBe(200);
+  });
+
   it('ignores CF-Connecting-IP when the peer is not Cloudflare', async () => {
     let last: Response | undefined;
     for (let i = 0; i < 6; i++) {

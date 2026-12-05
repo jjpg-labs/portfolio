@@ -1,6 +1,6 @@
 import { Resend } from 'resend';
 import { NextResponse } from 'next/server';
-import { resolveClientIp } from './client-ip';
+import { rateLimitKey, resolveClientIp } from './client-ip';
 import {
   bestEffortRateLimit,
   checkOrigin,
@@ -53,10 +53,10 @@ export async function POST(req: Request) {
 
   // Layer 3 — best-effort per-IP rate limit (see guard.ts). Behind Cloudflare
   // the key is CF-Connecting-IP; the log says where the key came from, never
-  // the IP itself.
+  // the IP itself. IPv6 is keyed by its /64 (see rateLimitKey).
   const { ip, source } = resolveClientIp(req.headers);
   console.info('[contact] rate-limit key source:', source);
-  if (!bestEffortRateLimit(ip)) {
+  if (!bestEffortRateLimit(rateLimitKey(ip))) {
     return NextResponse.json(
       { success: false, error: 'Demasiadas solicitudes' },
       { status: 429 },
