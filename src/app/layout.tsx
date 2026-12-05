@@ -11,7 +11,6 @@ import { ChildrenProps } from './types';
 import { ViewportProvider } from './context/ViewportContext';
 import { SITE_TITLE, SITE_DESCRIPTION, OG_SHARED } from './site-metadata';
 
-
 export const metadata: Metadata = {
   metadataBase: new URL('https://jjpg.dev'),
   title: SITE_TITLE,
