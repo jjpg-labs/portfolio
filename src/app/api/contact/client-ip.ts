@@ -97,3 +97,42 @@ export function resolveClientIp(headers: Headers): {
   if (first) return { ip: first, source: 'x-forwarded-for' };
   return { ip: 'unknown', source: 'unknown' };
 }
+
+/**
+ * Key for the per-IP rate limit (jjpg-labs/portfolio#61). A client with an
+ * IPv6 network controls its whole /64 and can rotate addresses inside it, so
+ * IPv6 collapses to its /64 prefix (`2001:db8:1:2::/64`). IPv4-mapped IPv6
+ * becomes the plain IPv4. IPv4 and non-IP values (`unknown`, garbage in
+ * `X-Forwarded-For`) are returned unchanged.
+ */
+export function rateLimitKey(ip: string): string {
+  if (isIP(ip) !== 6) return ip;
+
+  const lower = ip.toLowerCase();
+  const mapped = normalizeIp(lower);
+  if (isIP(mapped) === 4) return mapped;
+
+  let addr = lower.split('%')[0];
+  // Embedded IPv4 tail (`::1.2.3.4`) takes the place of the last two groups.
+  const tail = addr.match(/^(.*:)(\d+)\.(\d+)\.(\d+)\.(\d+)$/);
+  if (tail) {
+    const [, head, a, b, c, d] = tail;
+    const hex = (hi: string, lo: string) =>
+      ((Number(hi) << 8) | Number(lo)).toString(16);
+    addr = `${head}${hex(a, b)}:${hex(c, d)}`;
+  }
+
+  const [left, right] = addr.split('::');
+  const leftGroups = left ? left.split(':') : [];
+  const rightGroups = right ? right.split(':') : [];
+  const missing = 8 - leftGroups.length - rightGroups.length;
+  const groups = addr.includes('::')
+    ? [...leftGroups, ...Array<string>(missing).fill('0'), ...rightGroups]
+    : leftGroups;
+
+  const prefix = groups
+    .slice(0, 4)
+    .map((g) => parseInt(g, 16).toString(16))
+    .join(':');
+  return `${prefix}::/64`;
+}

@@ -158,9 +158,21 @@ export interface RateLimitOptions {
 // Module-level store shared by all requests handled by this process.
 const globalStore: Map<string, number[]> = new Map();
 
+// When each store was last swept in full. Kept per store (not in a module
+// variable) so a store injected by tests is swept deterministically from `now`.
+const lastSweep = new WeakMap<Map<string, number[]>, number>();
+
 /**
  * Best-effort in-memory, per-IP rate limit. Returns `true` when the request is
  * allowed and `false` when the limit is exceeded.
+ *
+ * Callers pass the IPv6 /64 key from `rateLimitKey` (client-ip.ts), not the
+ * raw address, so rotating addresses inside a /64 doesn't dodge the limit.
+ *
+ * The store is pruned on the call itself, with no timer: the calling key is
+ * rewritten with only its hits inside the window (never `[]`), and the whole
+ * store is swept at most once per window, dropping every key whose last hit is
+ * outside it. So the Map only holds keys seen in the last two windows.
  *
  * IMPORTANT: this is intentionally WEAK. The site runs on Coolify as a
  * long-lived Node process (`output: 'standalone'`), so the Map lives until the
@@ -178,6 +190,20 @@ export function bestEffortRateLimit(
   const store = opts.store ?? globalStore;
 
   const windowStart = now - windowMs;
+
+  const swept = lastSweep.get(store);
+  if (swept === undefined) {
+    lastSweep.set(store, now);
+  } else if (now - swept >= windowMs) {
+    for (const [key, times] of store) {
+      // Hits are appended in order, so the last one is the newest.
+      if (times.length === 0 || times[times.length - 1] <= windowStart) {
+        store.delete(key);
+      }
+    }
+    lastSweep.set(store, now);
+  }
+
   const hits = (store.get(ip) ?? []).filter((t) => t > windowStart);
 
   if (hits.length >= limit) {

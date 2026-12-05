@@ -1,7 +1,7 @@
 /**
  * @jest-environment node
  */
-import { resolveClientIp } from './client-ip';
+import { rateLimitKey, resolveClientIp } from './client-ip';
 
 const h = (init: Record<string, string>) => new Headers(init);
 
@@ -102,5 +102,38 @@ describe('resolveClientIp', () => {
       ip: '203.0.113.5',
       source: 'x-forwarded-for',
     });
+  });
+});
+
+describe('rateLimitKey', () => {
+  it('groups IPv6 addresses by their /64', () => {
+    const key = rateLimitKey('2001:db8:1:2::a');
+    expect(key).toBe('2001:db8:1:2::/64');
+    expect(rateLimitKey('2001:0db8:0001:0002:ffff::1')).toBe(key);
+    expect(rateLimitKey('2001:DB8:1:2:0:0:0:9')).toBe(key);
+    expect(rateLimitKey('2001:db8:1:3::a')).not.toBe(key);
+  });
+
+  it.each([
+    ['::1', '0:0:0:0::/64'],
+    ['2001:db8:1:2::', '2001:db8:1:2::/64'],
+    ['2001:db8::5', '2001:db8:0:0::/64'],
+    ['::ffff:0:1.2.3.4', '0:0:0:0::/64'],
+    ['2001:db8:1:2::203.0.113.1', '2001:db8:1:2::/64'],
+    ['2001:db8:1:2:3:4:203.0.113.1', '2001:db8:1:2::/64'],
+    ['fe80::1%eth0', 'fe80:0:0:0::/64'],
+  ])('handles the compressed/embedded form %s', (ip, key) => {
+    expect(rateLimitKey(ip)).toBe(key);
+  });
+
+  it('returns IPv4 and non-IP values unchanged', () => {
+    expect(rateLimitKey('203.0.113.1')).toBe('203.0.113.1');
+    expect(rateLimitKey('unknown')).toBe('unknown');
+    expect(rateLimitKey('basura')).toBe('basura');
+  });
+
+  it('turns an IPv4-mapped IPv6 into the plain IPv4', () => {
+    expect(rateLimitKey('::ffff:203.0.113.1')).toBe('203.0.113.1');
+    expect(rateLimitKey('::FFFF:203.0.113.1')).toBe('203.0.113.1');
   });
 });
